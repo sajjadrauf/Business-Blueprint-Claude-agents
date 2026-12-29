@@ -5,20 +5,160 @@ plain-English plan of what to fix, in what order, and who should do it. It is
 backed by a draw.io customer journey from lead to delivery and a plan for the
 AI agents that put the business on autopilot.
 
-## Use it
+**Jump to:** [Install](#install) | [Make your first Blueprint](#make-your-first-blueprint) | [The team](#the-team) | [What you get](#what-you-get) | [Get updates](#get-updates) | [Fix a problem](#if-something-goes-wrong)
 
-You need [Claude Code](https://code.claude.com/docs) and Python 3.9 or newer. Install
-the PDF library once: `python3 -m pip install -r requirements.txt`
+## Install
 
-1. Open this folder in Claude Code.
-2. Type `/blueprint client-name`.
-3. Share an existing journey or notes. If there is none, say so and the agents
-   build the journey document with you, step by step.
-4. Confirm the facts, then approve the journey document.
-5. Approve the marketing doors and platforms.
-6. Confirm the bottleneck, fixes and best path.
-7. Send `clients/client-name/blueprint.pdf` to the client. Edit the diagram,
-   `customer-journey.drawio`, in [draw.io](https://app.diagrams.net).
+You only do this once. After that, making a Blueprint starts with one command.
+
+### Before you start
+
+You need:
+
+- A paid Claude account (Pro, Max, Ultra, Team or Enterprise) or a Claude
+  Console account. The free plan does not include Claude Code.
+- A Mac with macOS 13 or newer, Windows 10 or newer, or Linux.
+- Python 3.9 or newer.
+
+### Mac or Linux
+
+Open **Terminal**. On a Mac, press Command + Space, type `Terminal` and press
+Enter. Paste one step at a time.
+
+**1. Install Claude Code**
+
+```bash
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+Close Terminal, open it again, and check:
+
+```bash
+claude --version
+```
+
+You should see a version number.
+
+**2. Check Python**
+
+```bash
+python3 --version
+```
+
+If a Mac offers to install developer tools, accept and wait for it to finish. If
+the version is older than 3.9, get a new one from
+[python.org](https://www.python.org/downloads/).
+
+**3. Download the agents**
+
+```bash
+cd ~
+git clone https://github.com/sajjadrauf/Business-Blueprint-Claude-agents.git
+cd Business-Blueprint-Claude-agents
+```
+
+**4. Install the PDF library**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+```
+
+**5. Test it**
+
+```bash
+python3 scripts/build_pdf.py examples/home-services/journey.json
+```
+
+You should see `Wrote examples/home-services/blueprint.pdf`. Installation is done.
+
+### Windows
+
+Install these first:
+
+- [Python](https://www.python.org/downloads/). Tick **Add python.exe to PATH** in
+  the installer.
+- [Git for Windows](https://git-scm.com/downloads/win)
+
+Open **PowerShell** from the Start menu. Paste one step at a time.
+
+**1. Install Claude Code**
+
+```powershell
+irm https://claude.ai/install.ps1 | iex
+```
+
+Close PowerShell, open it again, and check:
+
+```powershell
+claude --version
+```
+
+**2. Download the agents**
+
+```powershell
+cd ~
+git clone https://github.com/sajjadrauf/Business-Blueprint-Claude-agents.git
+cd Business-Blueprint-Claude-agents
+```
+
+**3. Install the PDF library**
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+**4. Test it**
+
+```powershell
+python scripts/build_pdf.py examples/home-services/journey.json
+```
+
+You should see a line that starts with `Wrote`. Installation is done.
+
+## Make your first Blueprint
+
+**1. Open the folder and start Claude**
+
+Mac or Linux:
+
+```bash
+cd ~/Business-Blueprint-Claude-agents
+source .venv/bin/activate
+claude
+```
+
+Windows:
+
+```powershell
+cd ~/Business-Blueprint-Claude-agents
+claude
+```
+
+The first time, Claude opens your browser so you can sign in. It may also ask
+whether you trust this folder.
+
+**2. Start the interview**
+
+```
+/blueprint client-name
+```
+
+**3. Answer the questions.** Paste notes or an existing journey if you have one.
+If not, say so and the agents build it with you. Leave out personal details about
+the client's customers or patients.
+
+**4. Approve each step:** the facts, the journey, the marketing doors, then the
+Blueprint.
+
+**5. Find your files** in `clients/client-name/`:
+
+- `blueprint.pdf`: send this to the client
+- `customer-journey.drawio`: edit this at [draw.io](https://app.diagrams.net)
+
+Client files stay on your computer. Git ignores that folder, so back it up
+somewhere private.
 
 ## Any kind of business
 
@@ -94,9 +234,39 @@ Finished examples, all with made-up businesses and numbers:
   `python3 scripts/build_pdf.py clients/client-name/journey.json`
 - To link to your own shared diagram, add `--diagram-link "https://..."` to the
   second command.
-- Change the logo, colors, community link or its wording in `scripts/brand.py`.
-  Logo files are in `assets/`. Headings use Poppins (open font license included).
 - Run the tests: `python3 -m unittest discover tests`
+
+## Use your own brand
+
+Change the name, colors and links in `scripts/brand.py`, and replace `logo.png`
+and `logo-small.png` in `assets/`. If your logo has a different shape, change
+`LOGO_RATIO` too.
+
+## Get updates
+
+```bash
+cd ~/Business-Blueprint-Claude-agents
+git restore examples
+git pull
+```
+
+The second line resets the sample files, which the install test changes.
+
+If you changed any agents or templates yourself, save a copy first.
+
+## If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| `claude: command not found` | Close and reopen the terminal. Still there? See [Claude's install help](https://code.claude.com/docs/en/troubleshoot-install) |
+| `/blueprint` is not found | You are in the wrong folder. Close Claude, run the `cd` command above, and start `claude` again |
+| `No module named 'reportlab'` | Mac or Linux: run `source .venv/bin/activate`, then start `claude` again. Windows: repeat step 3 |
+| `externally-managed-environment` | Run all three commands in Mac step 4, starting with `python3 -m venv .venv` |
+| `python3` is not found on Windows | Tell Claude: "use python instead of python3" |
+| "Fix these before making the PDF" | Ask Claude to fix the items listed, then build again |
+| The draw.io button does not open | Open `customer-journey.drawio` at [draw.io](https://app.diagrams.net) instead |
+
+Need help? [Join the High Level Worx community](https://member.highlevelworx.com/).
 
 ## Client data
 

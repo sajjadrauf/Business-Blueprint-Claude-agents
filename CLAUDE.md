@@ -27,4 +27,5 @@ Rules for every agent:
   build both again.
 - These agents design automations. They do not message customers or change any
   live CRM or ad account.
+- If `python3` is not available, as on many Windows computers, use `python`.
 - Write in plain language, without em dashes.

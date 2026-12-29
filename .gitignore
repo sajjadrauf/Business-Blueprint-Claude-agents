@@ -3,6 +3,7 @@ clients/*
 !clients/.gitkeep
 
 __pycache__/
+.venv/
 .DS_Store
 .env
 .claude/settings.local.json
