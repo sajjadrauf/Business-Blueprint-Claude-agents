@@ -1,0 +1,719 @@
+{
+  "client": "Sample Home Services Company (fictional)",
+  "service": "AC and heating installation",
+  "blueprint": {
+    "prepared_on": "Example only: the business and its numbers are made up.",
+    "pain_points": [
+      {
+        "said": "Leads come in, then go cold",
+        "causes": "Lost sales",
+        "where": "New Lead"
+      },
+      {
+        "said": "Nobody follows up on open estimates",
+        "causes": "Lost sales",
+        "where": "Visit and Estimate"
+      },
+      {
+        "said": "Our tools don't talk to each other",
+        "causes": "Double entry and missed jobs",
+        "where": "Every stage"
+      },
+      {
+        "said": "I can't see my numbers",
+        "causes": "Guessing where to spend",
+        "where": "Every stage"
+      }
+    ],
+    "needs_from_client": [
+      "Access to the CRM, website forms, phone system and calendar",
+      "The current price list and booking rules",
+      "One person who can approve AI agents before they go live"
+    ],
+    "bottleneck": "New leads wait too long for a first reply, so many hire someone else",
+    "first_agent": "front-desk",
+    "best_path": "Frameworx",
+    "path_reason": "Tools are not connected, and the AI agents need one working system first",
+    "fixes": [
+      {
+        "fix": "Bring every form, call and message into one CRM",
+        "solves": "Leads get lost between tools",
+        "who": "High Level Worx",
+        "when": "To confirm"
+      },
+      {
+        "fix": "Launch the Front Desk Agent for replies and booking",
+        "solves": "Leads go cold before anyone answers",
+        "who": "High Level Worx, approved by you",
+        "when": "To confirm"
+      },
+      {
+        "fix": "Follow up on every open estimate",
+        "solves": "Estimates are sent and forgotten",
+        "who": "High Level Worx, approved by you",
+        "when": "To confirm"
+      },
+      {
+        "fix": "Start the 90-day marketing plan",
+        "solves": "Too few good leads in slow months",
+        "who": "High Level Worx and your team",
+        "when": "To confirm"
+      },
+      {
+        "fix": "Use one job checklist from deposit to install",
+        "solves": "Missing parts and permits delay jobs",
+        "who": "Your Operations manager",
+        "when": "To confirm"
+      },
+      {
+        "fix": "Review one KPI report every Monday",
+        "solves": "Decisions are made without numbers",
+        "who": "Business owner",
+        "when": "To confirm"
+      }
+    ],
+    "tools": [
+      {
+        "name": "CRM",
+        "used_for": "Contacts and calendar",
+        "monthly_cost": null,
+        "decision": "keep",
+        "why": "It becomes the one place for every lead"
+      },
+      {
+        "name": "Website forms",
+        "used_for": "New leads",
+        "monthly_cost": null,
+        "decision": "connect",
+        "why": "Leads arrive by email today and get missed"
+      },
+      {
+        "name": "Separate texting app",
+        "used_for": "Reminders",
+        "monthly_cost": 79,
+        "decision": "cancel",
+        "why": "The CRM can send these"
+      },
+      {
+        "name": "Separate email tool",
+        "used_for": "Newsletters",
+        "monthly_cost": 49,
+        "decision": "cancel",
+        "why": "The CRM can send these"
+      }
+    ],
+    "next_step": "Answer the open questions, then confirm dates and scope in writing"
+  },
+  "stages": [
+    {
+      "id": "attract",
+      "name": "Attract",
+      "goal": "Get homeowners to raise their hand",
+      "owner": "Marketing",
+      "triggers": [
+        "Campaign goes live",
+        "Homeowner sees an ad, search result or referral"
+      ],
+      "actions": [
+        {
+          "text": "Approve the monthly offer and ad budget",
+          "by": "human"
+        },
+        {
+          "text": "Draft ad, post and landing page variations for approval",
+          "by": "ai",
+          "agent": "campaign"
+        },
+        {
+          "text": "Capture the lead source on every form and call",
+          "by": "system"
+        }
+      ],
+      "moves_on_when": "A form, call or message arrives",
+      "if_stuck": "No leads for 3 days: alert Marketing and suggest a new offer or audience",
+      "kpis": [
+        {
+          "name": "Cost per lead",
+          "formula": "Ad spend / new leads",
+          "source": "Ad accounts and CRM",
+          "target": "Set with client"
+        }
+      ]
+    },
+    {
+      "id": "new-lead",
+      "name": "New Lead",
+      "goal": "Reach the lead while they are still looking",
+      "owner": "Office",
+      "triggers": [
+        "Form submitted",
+        "Missed or incoming call",
+        "Website or social message"
+      ],
+      "actions": [
+        {
+          "text": "Create the contact, check for duplicates, open an opportunity",
+          "by": "system"
+        },
+        {
+          "text": "Reply by the channel they used and answer common questions",
+          "by": "ai",
+          "agent": "front-desk"
+        },
+        {
+          "text": "Take over any call the agent transfers",
+          "by": "human"
+        }
+      ],
+      "moves_on_when": "The lead replies or answers",
+      "if_stuck": "No reply: start the follow-up sequence and stop as soon as they answer or opt out",
+      "kpis": [
+        {
+          "name": "Speed to lead",
+          "formula": "Median time from lead created to first reply",
+          "source": "CRM",
+          "target": "Set with client"
+        },
+        {
+          "name": "Contact rate",
+          "formula": "Leads reached / new leads",
+          "source": "CRM",
+          "target": "Set with client"
+        }
+      ]
+    },
+    {
+      "id": "qualify",
+      "name": "Qualify and Book",
+      "goal": "Book site visits with the right customers",
+      "owner": "Office",
+      "triggers": [
+        "Lead replies or answers a call"
+      ],
+      "actions": [
+        {
+          "text": "Ask about address, system age, problem, timing and ownership",
+          "by": "ai",
+          "agent": "front-desk"
+        },
+        {
+          "text": "Offer open times and book the site visit",
+          "by": "ai",
+          "agent": "front-desk"
+        },
+        {
+          "text": "Send confirmation and visit reminders",
+          "by": "system"
+        },
+        {
+          "text": "Review unusual jobs before the visit",
+          "by": "human"
+        }
+      ],
+      "moves_on_when": "Site visit is on the calendar",
+      "if_stuck": "Qualified but not booked: offer two new times, then create a call task",
+      "kpis": [
+        {
+          "name": "Booking rate",
+          "formula": "Visits booked / leads reached",
+          "source": "CRM calendar",
+          "target": "Set with client"
+        }
+      ]
+    },
+    {
+      "id": "estimate",
+      "name": "Visit and Estimate",
+      "goal": "Give a clear price the customer trusts",
+      "owner": "Sales",
+      "triggers": [
+        "Site visit marked complete"
+      ],
+      "actions": [
+        {
+          "text": "Inspect the home, take photos and measure",
+          "by": "human"
+        },
+        {
+          "text": "Turn visit notes into a draft estimate",
+          "by": "ai",
+          "agent": "estimate"
+        },
+        {
+          "text": "Check price and scope, then send",
+          "by": "human"
+        },
+        {
+          "text": "Follow up on the open estimate",
+          "by": "ai",
+          "agent": "follow-up"
+        }
+      ],
+      "moves_on_when": "Customer accepts the estimate",
+      "if_stuck": "No decision: the follow-up agent asks what is holding them back and routes price questions to Sales",
+      "kpis": [
+        {
+          "name": "Estimate turnaround",
+          "formula": "Median time from visit to estimate sent",
+          "source": "CRM",
+          "target": "Set with client"
+        },
+        {
+          "name": "Close rate",
+          "formula": "Estimates accepted / estimates sent",
+          "source": "CRM",
+          "target": "Set with client"
+        }
+      ]
+    },
+    {
+      "id": "schedule",
+      "name": "Deposit and Schedule",
+      "goal": "Get the job ready with no surprises",
+      "owner": "Operations",
+      "triggers": [
+        "Estimate accepted"
+      ],
+      "actions": [
+        {
+          "text": "Send agreement and deposit request",
+          "by": "system"
+        },
+        {
+          "text": "Build the job checklist, chase missing items and propose an install date",
+          "by": "ai",
+          "agent": "job-coordinator"
+        },
+        {
+          "text": "Order equipment and confirm crew and permit",
+          "by": "human"
+        }
+      ],
+      "moves_on_when": "Deposit, equipment, permit and crew are confirmed",
+      "if_stuck": "Any item still open 2 days before the job: alert the Operations manager",
+      "kpis": [
+        {
+          "name": "Days to install",
+          "formula": "Median days from acceptance to install",
+          "source": "Job calendar",
+          "target": "Set with client"
+        }
+      ]
+    },
+    {
+      "id": "deliver",
+      "name": "Deliver the Job",
+      "goal": "Finish the work and leave a happy customer",
+      "owner": "Operations",
+      "triggers": [
+        "Install day arrives"
+      ],
+      "actions": [
+        {
+          "text": "Send crew details and arrival time",
+          "by": "system"
+        },
+        {
+          "text": "Install, test and walk the customer through it",
+          "by": "human"
+        },
+        {
+          "text": "Send the final invoice when the job is marked done",
+          "by": "system"
+        },
+        {
+          "text": "Check satisfaction, ask for an honest review, flag any problem",
+          "by": "ai",
+          "agent": "aftercare"
+        }
+      ],
+      "moves_on_when": "Customer signs off and the invoice is paid",
+      "if_stuck": "Problem reported or invoice overdue: pause review requests and create an urgent manager task",
+      "kpis": [
+        {
+          "name": "On-time completion",
+          "formula": "Jobs finished on the planned date / all jobs",
+          "source": "Job calendar",
+          "target": "Set with client"
+        },
+        {
+          "name": "Callback rate",
+          "formula": "Jobs needing a return visit / completed jobs",
+          "source": "Job records",
+          "target": "Set with client"
+        }
+      ]
+    }
+  ],
+  "ai_agents": [
+    {
+      "id": "campaign",
+      "build_phase": 3,
+      "needs": "Approved offers, brand rules and past ad results",
+      "name": "Campaign Assistant",
+      "area": "marketing",
+      "replaces": "Writing first drafts of ads, posts and pages",
+      "trigger": "Monthly offer is approved",
+      "does": "Drafts variations from the approved offer and past results",
+      "hands_off_when": "Every draft, for approval before it is published",
+      "never_does": "Publish or change budget alone"
+    },
+    {
+      "id": "follow-up",
+      "build_phase": 1,
+      "needs": "Recorded consent, opt-out handling and agreed follow-up times",
+      "name": "Follow-up Agent",
+      "area": "marketing",
+      "replaces": "Chasing quiet leads and open estimates",
+      "trigger": "No reply or decision within the agreed time",
+      "does": "Sends personal follow-ups and records the reason for delay",
+      "hands_off_when": "Customer asks for a discount, a person or a scope change",
+      "never_does": "Offer discounts or message anyone who opted out"
+    },
+    {
+      "id": "front-desk",
+      "build_phase": 1,
+      "needs": "Approved answers, booking rules, calendar access and a person for transfers",
+      "name": "Front Desk Agent",
+      "area": "operations",
+      "replaces": "First replies, qualifying questions and booking",
+      "trigger": "New call, form or message",
+      "does": "Answers from approved information, qualifies and books",
+      "hands_off_when": "Emergency, complaint, unclear answer or request for a person",
+      "never_does": "Quote prices or give repair or safety instructions"
+    },
+    {
+      "id": "estimate",
+      "build_phase": 2,
+      "needs": "Current price list and a standard visit form",
+      "name": "Estimate Assistant",
+      "area": "operations",
+      "replaces": "Typing visit notes into an estimate",
+      "trigger": "Site visit notes are submitted",
+      "does": "Drafts scope and line items from the approved price list",
+      "hands_off_when": "Every estimate, for review before sending",
+      "never_does": "Send an estimate or invent a price"
+    },
+    {
+      "id": "job-coordinator",
+      "build_phase": 2,
+      "needs": "One job checklist with an owner for each item",
+      "name": "Job Coordinator",
+      "area": "operations",
+      "replaces": "Checking and chasing job paperwork",
+      "trigger": "Estimate is accepted",
+      "does": "Tracks the checklist, sends reminders and proposes dates",
+      "hands_off_when": "An item is late or the schedule conflicts",
+      "never_does": "Order equipment or confirm a crew"
+    },
+    {
+      "id": "aftercare",
+      "build_phase": 2,
+      "needs": "A reliable 'job complete' status and the review link",
+      "name": "Aftercare Agent",
+      "area": "operations",
+      "replaces": "Satisfaction checks and review requests",
+      "trigger": "Job is marked complete",
+      "does": "Checks in with every customer and invites an honest review",
+      "hands_off_when": "Customer reports any problem",
+      "never_does": "Offer rewards for reviews or ask only happy customers"
+    },
+    {
+      "id": "kpi-reporter",
+      "build_phase": 3,
+      "needs": "Stages kept up to date and KPI targets agreed",
+      "name": "KPI Reporter",
+      "area": "kpi",
+      "replaces": "Building the weekly numbers by hand",
+      "trigger": "Every Monday morning, or when a KPI misses its target",
+      "does": "Pulls the numbers, explains changes and lists the top 3 fixes",
+      "hands_off_when": "Data is missing or sources disagree",
+      "never_does": "Fill gaps with estimated numbers"
+    }
+  ],
+  "repeating_tasks": [
+    {
+      "task": "First reply to new leads",
+      "area": "operations",
+      "times_per_week": 40,
+      "minutes_each": 6,
+      "verdict": "replace",
+      "agent": "front-desk",
+      "why": "High volume, same questions, speed matters"
+    },
+    {
+      "task": "Qualify and book visits",
+      "area": "operations",
+      "times_per_week": 25,
+      "minutes_each": 12,
+      "verdict": "replace",
+      "agent": "front-desk",
+      "why": "Fixed questions and calendar rules"
+    },
+    {
+      "task": "Follow up on open estimates",
+      "area": "marketing",
+      "times_per_week": 20,
+      "minutes_each": 5,
+      "verdict": "replace",
+      "agent": "follow-up",
+      "why": "Often skipped when the team is busy"
+    },
+    {
+      "task": "Weekly KPI report",
+      "area": "kpi",
+      "times_per_week": 1,
+      "minutes_each": 90,
+      "verdict": "replace",
+      "agent": "kpi-reporter",
+      "why": "Same data and layout every week"
+    },
+    {
+      "task": "Chase job paperwork",
+      "area": "operations",
+      "times_per_week": null,
+      "minutes_each": null,
+      "verdict": "replace",
+      "agent": "job-coordinator",
+      "why": "Checklist work with clear rules"
+    },
+    {
+      "task": "Satisfaction checks and review requests",
+      "area": "operations",
+      "times_per_week": null,
+      "minutes_each": null,
+      "verdict": "replace",
+      "agent": "aftercare",
+      "why": "Same message after every job"
+    },
+    {
+      "task": "Write estimates",
+      "area": "operations",
+      "times_per_week": 12,
+      "minutes_each": 30,
+      "verdict": "assist",
+      "agent": "estimate",
+      "why": "AI drafts, but a person must own price and scope"
+    },
+    {
+      "task": "Create ads and posts",
+      "area": "marketing",
+      "times_per_week": 5,
+      "minutes_each": 45,
+      "verdict": "assist",
+      "agent": "campaign",
+      "why": "AI drafts, a person approves claims and brand"
+    },
+    {
+      "task": "Site inspection",
+      "area": "operations",
+      "times_per_week": 12,
+      "minutes_each": 60,
+      "verdict": "human",
+      "agent": null,
+      "why": "Needs a trained person on site"
+    }
+  ],
+  "marketing_plan": {
+    "big_idea": "Homeowners arrive through four doors: a search, a past customer, a local partner or a neighbor's finished job. Use all four",
+    "doors": [
+      {
+        "name": "Search",
+        "goal": "Be the first company they find and trust",
+        "why": "People often search when something has already broken",
+        "actions": [
+          {
+            "when": "Week 1",
+            "do": "Complete the Google profile and add job photos every week",
+            "who": "High Level Worx"
+          },
+          {
+            "when": "Month 1-2",
+            "do": "Add a page for each main service and city",
+            "who": "High Level Worx"
+          },
+          {
+            "when": "Month 3",
+            "do": "Start local search ads",
+            "who": "High Level Worx"
+          }
+        ],
+        "track": "Calls, forms and new reviews",
+        "rules": "Ask every customer for an honest review, with no reward"
+      },
+      {
+        "name": "Past customers",
+        "goal": "Be the company they call again",
+        "why": "They already know your work, and systems need regular service",
+        "actions": [
+          {
+            "when": "Week 2",
+            "do": "Offer a seasonal check to past customers who agreed to hear from you",
+            "who": "Office manager"
+          },
+          {
+            "when": "Monthly",
+            "do": "Send one useful home tip by email",
+            "who": "High Level Worx"
+          },
+          {
+            "when": "Ongoing",
+            "do": "Ask for a review the week the job is finished",
+            "who": "Office manager"
+          }
+        ],
+        "track": "Repeat jobs and referrals",
+        "rules": "Contact only people who agreed, with a way to opt out"
+      },
+      {
+        "name": "Local partners",
+        "goal": "Be the installer partners feel safe recommending",
+        "why": "Property managers, realtors and builders meet homeowners first",
+        "actions": [
+          {
+            "when": "Month 1",
+            "do": "List 30 property managers, realtors and builders",
+            "who": "High Level Worx"
+          },
+          {
+            "when": "Month 2",
+            "do": "Meet two partners a week",
+            "who": "Owner"
+          }
+        ],
+        "track": "Jobs sent by partners",
+        "rules": "Check the rules for your state and trade before paying any referral fee"
+      },
+      {
+        "name": "Neighbors",
+        "goal": "Be the name on the street",
+        "why": "People trust work they can see nearby",
+        "actions": [
+          {
+            "when": "Month 2",
+            "do": "Put a yard sign at each finished job, with permission",
+            "who": "Install crew"
+          },
+          {
+            "when": "Month 2",
+            "do": "Leave a card at nearby homes where local rules allow it",
+            "who": "Install crew"
+          }
+        ],
+        "track": "Leads that mention a neighbor or sign",
+        "rules": "Get the homeowner's permission before signs or photos"
+      }
+    ],
+    "partner_tiers": [
+      {
+        "tier": "A",
+        "who": "Send jobs most months",
+        "contact": "Meet every month"
+      },
+      {
+        "tier": "B",
+        "who": "Send some jobs",
+        "contact": "Update every 3 months"
+      },
+      {
+        "tier": "C",
+        "who": "New partners",
+        "contact": "Introduce yourself and share one finished job"
+      }
+    ],
+    "months": [
+      {
+        "goal": "Get found and get known",
+        "tasks": [
+          {
+            "door": "Search",
+            "task": "Complete the Google profile"
+          },
+          {
+            "door": "Past customers",
+            "task": "Offer a seasonal check"
+          },
+          {
+            "door": "Local partners",
+            "task": "List 30 partners"
+          },
+          {
+            "door": "All",
+            "task": "Track the source of every lead"
+          }
+        ]
+      },
+      {
+        "goal": "Build trust",
+        "tasks": [
+          {
+            "door": "Search",
+            "task": "Add service and city pages"
+          },
+          {
+            "door": "Local partners",
+            "task": "Meet two partners a week"
+          },
+          {
+            "door": "Neighbors",
+            "task": "Start yard signs and cards"
+          },
+          {
+            "door": "Past customers",
+            "task": "Send the monthly email"
+          }
+        ]
+      },
+      {
+        "goal": "Grow what works",
+        "tasks": [
+          {
+            "door": "Search",
+            "task": "Start local search ads"
+          },
+          {
+            "door": "Local partners",
+            "task": "Meet the best partners monthly"
+          },
+          {
+            "door": "All",
+            "task": "Move budget to the door with the lowest cost per job"
+          }
+        ]
+      }
+    ],
+    "ad_messages": [
+      {
+        "audience": "Homeowners with a problem now",
+        "channel": "Local search ads",
+        "message": "AC not cooling? See open visit times and book online."
+      },
+      {
+        "audience": "Past customers",
+        "channel": "Email",
+        "message": "Summer is close. Want us to check your system before the heat arrives?"
+      }
+    ],
+    "budget": [
+      {
+        "item": "Local search ads",
+        "amount": "To confirm",
+        "starts": "Month 3"
+      },
+      {
+        "item": "Yard signs and cards",
+        "amount": "To confirm",
+        "starts": "Month 2"
+      }
+    ],
+    "agreed_result": "To confirm in writing before launch: what counts as a result, the number and the deadline",
+    "sources": []
+  },
+  "open_questions": [
+    "What target should each KPI have, and what is the number today?",
+    "How long does chasing paperwork and asking for reviews take each week?",
+    "Who takes transferred calls after hours?",
+    "How is consent for texts and AI calls collected and recorded?",
+    "What is the monthly budget for ads?"
+  ]
+}

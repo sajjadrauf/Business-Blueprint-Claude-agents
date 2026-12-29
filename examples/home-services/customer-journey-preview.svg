@@ -1,0 +1,942 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2434" height="5621" viewBox="0 0 2434 5621" font-family="Helvetica, Arial, sans-serif"><defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8z" fill="#444B54"/></marker></defs><rect width="100%" height="100%" fill="#fff"/><g transform="translate(0 0)">
+<image x="1065" y="22" width="220" height="38.0" href="data:image/png;base64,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"/>
+<rect x="40" y="20" width="1100" height="34" rx="0" fill="none" stroke="none"/>
+<text x="49" y="44.7" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="bold">Sample Home Services Company (fictional): Blueprint</text>
+<rect x="40" y="56" width="1100" height="24" rx="0" fill="none" stroke="none"/>
+<text x="49" y="72.5" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">What to fix, in what order, and who should do it</text>
+<rect x="40" y="100" width="405" height="69" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="49" y="122.2" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="bold">Biggest bottleneck</text>
+<text x="49" y="139.1" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="normal">New leads wait too long for a first reply, so many</text>
+<text x="49" y="156.0" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="normal">hire someone else</text>
+<rect x="460" y="100" width="405" height="69" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="469" y="122.2" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="bold">First AI agent: Front Desk Agent</text>
+<text x="469" y="139.1" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="normal">Replaces: First replies, qualifying questions and</text>
+<text x="469" y="156.0" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="normal">booking</text>
+<rect x="880" y="100" width="405" height="69" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="889" y="122.2" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="bold">Best path: Frameworx</text>
+<text x="889" y="139.1" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="normal">Tools are not connected, and the AI agents need one</text>
+<text x="889" y="156.0" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="normal">working system first</text>
+<rect x="40" y="193" width="50" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="49" y="213.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">#</text>
+<rect x="90" y="193" width="420" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="99" y="213.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">What to fix, in order</text>
+<rect x="510" y="193" width="375" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="519" y="213.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Problem it solves</text>
+<rect x="885" y="193" width="250" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="894" y="213.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Who does it</text>
+<rect x="1135" y="193" width="150" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="1144" y="213.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">When</text>
+<rect x="40" y="225" width="50" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="246.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1</text>
+<rect x="90" y="225" width="420" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="99" y="246.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Bring every form, call and message into one CRM</text>
+<rect x="510" y="225" width="375" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="246.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Leads get lost between tools</text>
+<rect x="885" y="225" width="250" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="894" y="246.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">High Level Worx</text>
+<rect x="1135" y="225" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1144" y="246.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="40" y="259" width="50" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="280.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2</text>
+<rect x="90" y="259" width="420" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="99" y="280.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Launch the Front Desk Agent for replies and booking</text>
+<rect x="510" y="259" width="375" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="280.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Leads go cold before anyone answers</text>
+<rect x="885" y="259" width="250" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="894" y="280.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">High Level Worx, approved by you</text>
+<rect x="1135" y="259" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1144" y="280.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="40" y="293" width="50" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="314.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3</text>
+<rect x="90" y="293" width="420" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="99" y="314.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Follow up on every open estimate</text>
+<rect x="510" y="293" width="375" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="314.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Estimates are sent and forgotten</text>
+<rect x="885" y="293" width="250" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="894" y="314.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">High Level Worx, approved by you</text>
+<rect x="1135" y="293" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1144" y="314.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="40" y="327" width="50" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="348.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">4</text>
+<rect x="90" y="327" width="420" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="99" y="348.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Start the 90-day marketing plan</text>
+<rect x="510" y="327" width="375" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="348.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Too few good leads in slow months</text>
+<rect x="885" y="327" width="250" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="894" y="348.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">High Level Worx and your team</text>
+<rect x="1135" y="327" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1144" y="348.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="40" y="361" width="50" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="382.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">5</text>
+<rect x="90" y="361" width="420" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="99" y="382.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Use one job checklist from deposit to install</text>
+<rect x="510" y="361" width="375" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="382.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Missing parts and permits delay jobs</text>
+<rect x="885" y="361" width="250" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="894" y="382.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Your Operations manager</text>
+<rect x="1135" y="361" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1144" y="382.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="40" y="395" width="50" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="416.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">6</text>
+<rect x="90" y="395" width="420" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="99" y="416.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Review one KPI report every Monday</text>
+<rect x="510" y="395" width="375" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="416.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Decisions are made without numbers</text>
+<rect x="885" y="395" width="250" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="894" y="416.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Business owner</text>
+<rect x="1135" y="395" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1144" y="416.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="40" y="457" width="250" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="49" y="477.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Tool</text>
+<rect x="290" y="457" width="270" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="299" y="477.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Used for</text>
+<rect x="560" y="457" width="140" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="569" y="477.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Cost a month</text>
+<rect x="700" y="457" width="120" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="709" y="477.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Decision</text>
+<rect x="820" y="457" width="465" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="829" y="477.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Why</text>
+<rect x="40" y="489" width="250" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="510.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">CRM</text>
+<rect x="290" y="489" width="270" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="299" y="510.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Contacts and calendar</text>
+<rect x="560" y="489" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="569" y="510.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="700" y="489" width="120" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="709" y="510.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Keep</text>
+<rect x="820" y="489" width="465" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="829" y="510.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">It becomes the one place for every lead</text>
+<rect x="40" y="523" width="250" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="544.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Website forms</text>
+<rect x="290" y="523" width="270" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="299" y="544.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">New leads</text>
+<rect x="560" y="523" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="569" y="544.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="700" y="523" width="120" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="709" y="544.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Connect</text>
+<rect x="820" y="523" width="465" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="829" y="544.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Leads arrive by email today and get missed</text>
+<rect x="40" y="557" width="250" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="578.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Separate texting app</text>
+<rect x="290" y="557" width="270" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="299" y="578.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Reminders</text>
+<rect x="560" y="557" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="569" y="578.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">$79</text>
+<rect x="700" y="557" width="120" height="34" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="709" y="578.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Cancel</text>
+<rect x="820" y="557" width="465" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="829" y="578.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">The CRM can send these</text>
+<rect x="40" y="591" width="250" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="612.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Separate email tool</text>
+<rect x="290" y="591" width="270" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="299" y="612.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Newsletters</text>
+<rect x="560" y="591" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="569" y="612.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">$49</text>
+<rect x="700" y="591" width="120" height="34" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="709" y="612.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Cancel</text>
+<rect x="820" y="591" width="465" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="829" y="612.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">The CRM can send these</text>
+<rect x="40" y="649" width="1245" height="35" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="671.0" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="bold">Next step: Answer the open questions, then confirm dates and scope in writing</text>
+<rect x="40" y="696" width="1245" height="40" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="662.5" y="720.9" font-size="14" fill="#0B66C3" text-anchor="middle" font-weight="bold">Join the High Level Worx community</text>
+</g>
+<g transform="translate(0 806)">
+<image x="2174" y="22" width="220" height="38.0" href="data:image/png;base64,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"/>
+<rect x="40" y="20" width="1100" height="34" rx="0" fill="none" stroke="none"/>
+<text x="49" y="44.7" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="bold">Sample Home Services Company (fictional): Customer Journey</text>
+<rect x="40" y="56" width="1100" height="24" rx="0" fill="none" stroke="none"/>
+<text x="49" y="72.5" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">AC and heating installation, from first contact to delivery</text>
+<rect x="40" y="86" width="160" height="24" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="120.0" y="101.8" font-size="11" fill="#1A1A1A" text-anchor="middle" font-weight="normal">Team does it</text>
+<rect x="210" y="86" width="160" height="24" rx="5" fill="#E9ECEF" stroke="#8A939D"/>
+<text x="290.0" y="101.8" font-size="11" fill="#1A1A1A" text-anchor="middle" font-weight="normal">System automation</text>
+<rect x="380" y="86" width="160" height="24" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="460.0" y="101.8" font-size="11" fill="#1A1A1A" text-anchor="middle" font-weight="normal">AI agent does it</text>
+<rect x="40" y="120" width="2354" height="114" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="181.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal"></text>
+<rect x="40" y="120" width="120" height="114" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="100.0" y="181.6" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Stage</text>
+<rect x="40" y="234" width="2354" height="93" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="284.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal"></text>
+<rect x="40" y="234" width="120" height="93" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="100.0" y="285.1" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Triggers</text>
+<rect x="40" y="327" width="2354" height="339" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="500.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal"></text>
+<rect x="40" y="327" width="120" height="339" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="100.0" y="492.6" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Actions, in</text>
+<text x="100.0" y="509.5" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">order</text>
+<rect x="40" y="666" width="2354" height="86" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="713.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal"></text>
+<rect x="40" y="666" width="120" height="86" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="100.0" y="713.5" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Moves on when</text>
+<rect x="40" y="752" width="2354" height="93" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="802.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal"></text>
+<rect x="40" y="752" width="120" height="93" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="100.0" y="803.0" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">If it stalls</text>
+<rect x="40" y="845" width="2354" height="78" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="888.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal"></text>
+<rect x="40" y="845" width="120" height="78" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="100.0" y="888.5" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">KPIs</text>
+<rect x="240" y="134" width="290" height="86" rx="5" fill="#111111" stroke="#111111"/>
+<text x="385.0" y="164.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1. Attract</text>
+<text x="385.0" y="181.6" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Get homeowners to raise their hand</text>
+<text x="385.0" y="198.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Owner: Marketing</text>
+<rect x="240" y="248" width="290" height="65" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="249" y="269.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Campaign goes live</text>
+<text x="249" y="284.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Homeowner sees an ad, search result or</text>
+<text x="249" y="300.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">referral</text>
+<rect x="240" y="341" width="290" height="65" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="249" y="362.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. Approve the monthly offer and ad</text>
+<text x="249" y="377.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">budget</text>
+<text x="249" y="393.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Team</text>
+<rect x="240" y="428" width="290" height="65" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="249" y="449.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Draft ad, post and landing page</text>
+<text x="249" y="464.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">variations for approval</text>
+<text x="249" y="480.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Campaign Assistant</text>
+<rect x="240" y="515" width="290" height="65" rx="5" fill="#E9ECEF" stroke="#8A939D"/>
+<text x="249" y="536.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Capture the lead source on every form</text>
+<text x="249" y="551.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">and call</text>
+<text x="249" y="567.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">System</text>
+<polygon points="258,680 512,680 530,709.0 512,738 258,738 240,709.0" fill="#FFFFFF" stroke="#111111"/>
+<text x="385.0" y="713.2" font-size="12" fill="#1A1A1A" text-anchor="middle" font-weight="normal">A form, call or message arrives</text>
+<rect x="240" y="766" width="290" height="65" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="249" y="794.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">No leads for 3 days: alert Marketing and</text>
+<text x="249" y="810.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">suggest a new offer or audience</text>
+<rect x="240" y="859" width="290" height="50" rx="5" fill="#FFFFFF" stroke="#8A939D"/>
+<text x="249" y="888.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Cost per lead: Set with client</text>
+<rect x="610" y="134" width="290" height="86" rx="5" fill="#111111" stroke="#111111"/>
+<text x="755.0" y="156.2" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2. New Lead</text>
+<text x="755.0" y="173.1" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Reach the lead while they are still</text>
+<text x="755.0" y="190.0" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">looking</text>
+<text x="755.0" y="206.9" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Owner: Office</text>
+<rect x="610" y="248" width="290" height="65" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="619" y="269.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Form submitted</text>
+<text x="619" y="284.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Missed or incoming call</text>
+<text x="619" y="300.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Website or social message</text>
+<rect x="610" y="341" width="290" height="65" rx="5" fill="#E9ECEF" stroke="#8A939D"/>
+<text x="619" y="362.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. Create the contact, check for</text>
+<text x="619" y="377.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">duplicates, open an opportunity</text>
+<text x="619" y="393.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">System</text>
+<rect x="610" y="428" width="290" height="65" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="619" y="449.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Reply by the channel they used and</text>
+<text x="619" y="464.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">answer common questions</text>
+<text x="619" y="480.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Front Desk Agent</text>
+<rect x="610" y="515" width="290" height="50" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="619" y="536.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Take over any call the agent transfers</text>
+<text x="619" y="552.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Team</text>
+<polygon points="628,680 882,680 900,709.0 882,738 628,738 610,709.0" fill="#FFFFFF" stroke="#111111"/>
+<text x="755.0" y="713.2" font-size="12" fill="#1A1A1A" text-anchor="middle" font-weight="normal">The lead replies or answers</text>
+<rect x="610" y="766" width="290" height="65" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="619" y="787.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">No reply: start the follow-up sequence</text>
+<text x="619" y="802.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">and stop as soon as they answer or opt</text>
+<text x="619" y="818.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">out</text>
+<rect x="610" y="859" width="290" height="50" rx="5" fill="#FFFFFF" stroke="#8A939D"/>
+<text x="619" y="880.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Speed to lead: Set with client</text>
+<text x="619" y="896.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Contact rate: Set with client</text>
+<rect x="980" y="134" width="290" height="86" rx="5" fill="#111111" stroke="#111111"/>
+<text x="1125.0" y="156.2" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3. Qualify and Book</text>
+<text x="1125.0" y="173.1" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Book site visits with the right</text>
+<text x="1125.0" y="190.0" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">customers</text>
+<text x="1125.0" y="206.9" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Owner: Office</text>
+<rect x="980" y="248" width="290" height="65" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="989" y="284.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Lead replies or answers a call</text>
+<rect x="980" y="341" width="290" height="65" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="989" y="362.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. Ask about address, system age,</text>
+<text x="989" y="377.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">problem, timing and ownership</text>
+<text x="989" y="393.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Front Desk Agent</text>
+<rect x="980" y="428" width="290" height="65" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="989" y="449.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Offer open times and book the site</text>
+<text x="989" y="464.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">visit</text>
+<text x="989" y="480.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Front Desk Agent</text>
+<rect x="980" y="515" width="290" height="50" rx="5" fill="#E9ECEF" stroke="#8A939D"/>
+<text x="989" y="536.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Send confirmation and visit reminders</text>
+<text x="989" y="552.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">System</text>
+<rect x="980" y="587" width="290" height="50" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="989" y="608.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">4. Review unusual jobs before the visit</text>
+<text x="989" y="624.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Team</text>
+<polygon points="998,680 1252,680 1270,709.0 1252,738 998,738 980,709.0" fill="#FFFFFF" stroke="#111111"/>
+<text x="1125.0" y="713.2" font-size="12" fill="#1A1A1A" text-anchor="middle" font-weight="normal">Site visit is on the calendar</text>
+<rect x="980" y="766" width="290" height="65" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="989" y="794.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Qualified but not booked: offer two new</text>
+<text x="989" y="810.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">times, then create a call task</text>
+<rect x="980" y="859" width="290" height="50" rx="5" fill="#FFFFFF" stroke="#8A939D"/>
+<text x="989" y="888.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Booking rate: Set with client</text>
+<rect x="1350" y="134" width="290" height="86" rx="5" fill="#111111" stroke="#111111"/>
+<text x="1495.0" y="164.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4. Visit and Estimate</text>
+<text x="1495.0" y="181.6" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Give a clear price the customer trusts</text>
+<text x="1495.0" y="198.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Owner: Sales</text>
+<rect x="1350" y="248" width="290" height="65" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="1359" y="284.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Site visit marked complete</text>
+<rect x="1350" y="341" width="290" height="65" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="1359" y="362.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. Inspect the home, take photos and</text>
+<text x="1359" y="377.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">measure</text>
+<text x="1359" y="393.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Team</text>
+<rect x="1350" y="428" width="290" height="50" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="1359" y="449.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Turn visit notes into a draft estimate</text>
+<text x="1359" y="465.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Estimate Assistant</text>
+<rect x="1350" y="500" width="290" height="50" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="1359" y="521.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Check price and scope, then send</text>
+<text x="1359" y="537.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Team</text>
+<rect x="1350" y="572" width="290" height="50" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="1359" y="593.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">4. Follow up on the open estimate</text>
+<text x="1359" y="609.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Follow-up Agent</text>
+<polygon points="1368,680 1622,680 1640,709.0 1622,738 1368,738 1350,709.0" fill="#FFFFFF" stroke="#111111"/>
+<text x="1495.0" y="713.2" font-size="12" fill="#1A1A1A" text-anchor="middle" font-weight="normal">Customer accepts the estimate</text>
+<rect x="1350" y="766" width="290" height="65" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="1359" y="787.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">No decision: the follow-up agent asks</text>
+<text x="1359" y="802.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">what is holding them back and routes</text>
+<text x="1359" y="818.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">price questions to Sales</text>
+<rect x="1350" y="859" width="290" height="50" rx="5" fill="#FFFFFF" stroke="#8A939D"/>
+<text x="1359" y="880.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Estimate turnaround: Set with client</text>
+<text x="1359" y="896.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Close rate: Set with client</text>
+<rect x="1720" y="134" width="290" height="86" rx="5" fill="#111111" stroke="#111111"/>
+<text x="1865.0" y="164.7" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5. Deposit and Schedule</text>
+<text x="1865.0" y="181.6" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Get the job ready with no surprises</text>
+<text x="1865.0" y="198.5" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Owner: Operations</text>
+<rect x="1720" y="248" width="290" height="65" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="1729" y="284.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Estimate accepted</text>
+<rect x="1720" y="341" width="290" height="50" rx="5" fill="#E9ECEF" stroke="#8A939D"/>
+<text x="1729" y="362.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. Send agreement and deposit request</text>
+<text x="1729" y="378.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">System</text>
+<rect x="1720" y="413" width="290" height="65" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="1729" y="434.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Build the job checklist, chase missing</text>
+<text x="1729" y="449.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">items and propose an install date</text>
+<text x="1729" y="465.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Job Coordinator</text>
+<rect x="1720" y="500" width="290" height="65" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="1729" y="521.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Order equipment and confirm crew and</text>
+<text x="1729" y="536.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">permit</text>
+<text x="1729" y="552.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Team</text>
+<polygon points="1738,680 1992,680 2010,709.0 1992,738 1738,738 1720,709.0" fill="#FFFFFF" stroke="#111111"/>
+<text x="1865.0" y="705.4" font-size="12" fill="#1A1A1A" text-anchor="middle" font-weight="normal">Deposit, equipment, permit and crew</text>
+<text x="1865.0" y="721.0" font-size="12" fill="#1A1A1A" text-anchor="middle" font-weight="normal">are confirmed</text>
+<rect x="1720" y="766" width="290" height="65" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="1729" y="794.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Any item still open 2 days before the</text>
+<text x="1729" y="810.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">job: alert the Operations manager</text>
+<rect x="1720" y="859" width="290" height="50" rx="5" fill="#FFFFFF" stroke="#8A939D"/>
+<text x="1729" y="888.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Days to install: Set with client</text>
+<rect x="2090" y="134" width="290" height="86" rx="5" fill="#111111" stroke="#111111"/>
+<text x="2235.0" y="156.2" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">6. Deliver the Job</text>
+<text x="2235.0" y="173.1" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Finish the work and leave a happy</text>
+<text x="2235.0" y="190.0" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">customer</text>
+<text x="2235.0" y="206.9" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Owner: Operations</text>
+<rect x="2090" y="248" width="290" height="65" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="2099" y="284.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Install day arrives</text>
+<rect x="2090" y="341" width="290" height="50" rx="5" fill="#E9ECEF" stroke="#8A939D"/>
+<text x="2099" y="362.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. Send crew details and arrival time</text>
+<text x="2099" y="378.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">System</text>
+<rect x="2090" y="413" width="290" height="65" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="2099" y="434.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Install, test and walk the customer</text>
+<text x="2099" y="449.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">through it</text>
+<text x="2099" y="465.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Team</text>
+<rect x="2090" y="500" width="290" height="65" rx="5" fill="#E9ECEF" stroke="#8A939D"/>
+<text x="2099" y="521.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Send the final invoice when the job is</text>
+<text x="2099" y="536.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">marked done</text>
+<text x="2099" y="552.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">System</text>
+<rect x="2090" y="587" width="290" height="65" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="2099" y="608.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">4. Check satisfaction, ask for an honest</text>
+<text x="2099" y="623.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">review, flag any problem</text>
+<text x="2099" y="639.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Aftercare Agent</text>
+<polygon points="2108,680 2362,680 2380,709.0 2362,738 2108,738 2090,709.0" fill="#FFFFFF" stroke="#111111"/>
+<text x="2235.0" y="705.4" font-size="12" fill="#1A1A1A" text-anchor="middle" font-weight="normal">Customer signs off and the invoice</text>
+<text x="2235.0" y="721.0" font-size="12" fill="#1A1A1A" text-anchor="middle" font-weight="normal">is paid</text>
+<rect x="2090" y="766" width="290" height="65" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="2099" y="787.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Problem reported or invoice overdue:</text>
+<text x="2099" y="802.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">pause review requests and create an</text>
+<text x="2099" y="818.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">urgent manager task</text>
+<rect x="2090" y="859" width="290" height="50" rx="5" fill="#FFFFFF" stroke="#8A939D"/>
+<text x="2099" y="880.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">On-time completion: Set with client</text>
+<text x="2099" y="896.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Callback rate: Set with client</text>
+<polyline points="385.0,220 385.0,248" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="385.0,313 385.0,341" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="385.0,406 385.0,428" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="385.0,493 385.0,515" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="385.0,580 385.0,680" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="385.0,738 385.0,766" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="389.0" y="756.0" font-size="11">Not yet</text>
+<polyline points="240,798.5 224,798.5 224,373.5 240,373.5" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<polyline points="755.0,220 755.0,248" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="755.0,313 755.0,341" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="755.0,406 755.0,428" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="755.0,493 755.0,515" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="755.0,565 755.0,680" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="755.0,738 755.0,766" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="759.0" y="756.0" font-size="11">Not yet</text>
+<polyline points="610,798.5 594,798.5 594,373.5 610,373.5" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<polyline points="1125.0,220 1125.0,248" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1125.0,313 1125.0,341" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1125.0,406 1125.0,428" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1125.0,493 1125.0,515" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1125.0,565 1125.0,587" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1125.0,637 1125.0,680" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1125.0,738 1125.0,766" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="1129.0" y="756.0" font-size="11">Not yet</text>
+<polyline points="980,798.5 964,798.5 964,373.5 980,373.5" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<polyline points="1495.0,220 1495.0,248" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1495.0,313 1495.0,341" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1495.0,406 1495.0,428" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1495.0,478 1495.0,500" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1495.0,550 1495.0,572" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1495.0,622 1495.0,680" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1495.0,738 1495.0,766" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="1499.0" y="756.0" font-size="11">Not yet</text>
+<polyline points="1350,798.5 1334,798.5 1334,373.5 1350,373.5" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<polyline points="1865.0,220 1865.0,248" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1865.0,313 1865.0,341" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1865.0,391 1865.0,413" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1865.0,478 1865.0,500" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1865.0,565 1865.0,680" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="1865.0,738 1865.0,766" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="1869.0" y="756.0" font-size="11">Not yet</text>
+<polyline points="1720,798.5 1704,798.5 1704,366.0 1720,366.0" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<polyline points="2235.0,220 2235.0,248" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="2235.0,313 2235.0,341" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="2235.0,391 2235.0,413" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="2235.0,478 2235.0,500" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="2235.0,565 2235.0,587" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="2235.0,652 2235.0,680" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="2235.0,738 2235.0,766" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="2239.0" y="756.0" font-size="11">Not yet</text>
+<polyline points="2090,798.5 2074,798.5 2074,366.0 2090,366.0" fill="none" stroke="#444B54" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<polyline points="530,709.0 566,709.0 566,177.0 610,177.0" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<text x="570.0" y="447.0" font-size="11">Yes</text>
+<polyline points="900,709.0 936,709.0 936,177.0 980,177.0" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<text x="940.0" y="447.0" font-size="11">Yes</text>
+<polyline points="1270,709.0 1306,709.0 1306,177.0 1350,177.0" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<text x="1310.0" y="447.0" font-size="11">Yes</text>
+<polyline points="1640,709.0 1676,709.0 1676,177.0 1720,177.0" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<text x="1680.0" y="447.0" font-size="11">Yes</text>
+<polyline points="2010,709.0 2046,709.0 2046,177.0 2090,177.0" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<text x="2050.0" y="447.0" font-size="11">Yes</text>
+</g>
+<g transform="translate(0 1799)">
+<rect x="40" y="20" width="1100" height="34" rx="0" fill="none" stroke="none"/>
+<text x="49" y="44.7" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="bold">Sample Home Services Company (fictional): 90-Day Marketing Plan</text>
+<rect x="40" y="56" width="1100" height="24" rx="0" fill="none" stroke="none"/>
+<text x="49" y="72.5" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">Homeowners arrive through four doors: a search, a past customer, a local partner or a neighbor&#x27;s finished job. Use all four.</text>
+<rect x="40.0" y="100" width="300.0" height="81" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="49.0" y="129.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">1. Search</text>
+<text x="49.0" y="144.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Be the first company they find and trust</text>
+<text x="49.0" y="160.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Track: Calls, forms and new reviews</text>
+<rect x="355.0" y="100" width="300.0" height="81" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="364.0" y="129.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">2. Past customers</text>
+<text x="364.0" y="144.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Be the company they call again</text>
+<text x="364.0" y="160.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Track: Repeat jobs and referrals</text>
+<rect x="670.0" y="100" width="300.0" height="81" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="679.0" y="121.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">3. Local partners</text>
+<text x="679.0" y="136.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Be the installer partners feel safe</text>
+<text x="679.0" y="152.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">recommending</text>
+<text x="679.0" y="168.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Track: Jobs sent by partners</text>
+<rect x="985.0" y="100" width="300.0" height="81" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="994.0" y="121.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">4. Neighbors</text>
+<text x="994.0" y="136.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Be the name on the street</text>
+<text x="994.0" y="152.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Track: Leads that mention a neighbor or</text>
+<text x="994.0" y="168.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">sign</text>
+<rect x="40" y="211" width="375" height="54" rx="5" fill="#111111" stroke="#111111"/>
+<text x="227.5" y="233.8" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Month 1</text>
+<text x="227.5" y="252.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Get found and get known</text>
+<rect x="40" y="279" width="375" height="50" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="49" y="300.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Search</text>
+<text x="49" y="316.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Complete the Google profile</text>
+<rect x="40" y="339" width="375" height="50" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="360.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Past customers</text>
+<text x="49" y="376.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Offer a seasonal check</text>
+<rect x="40" y="399" width="375" height="50" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="49" y="420.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Local partners</text>
+<text x="49" y="436.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">List 30 partners</text>
+<rect x="40" y="459" width="375" height="50" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="480.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">All</text>
+<text x="49" y="496.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Track the source of every lead</text>
+<rect x="475" y="211" width="375" height="54" rx="5" fill="#111111" stroke="#111111"/>
+<text x="662.5" y="233.8" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Month 2</text>
+<text x="662.5" y="252.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Build trust</text>
+<rect x="475" y="279" width="375" height="50" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="484" y="300.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Search</text>
+<text x="484" y="316.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Add service and city pages</text>
+<rect x="475" y="339" width="375" height="50" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="484" y="360.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Local partners</text>
+<text x="484" y="376.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Meet two partners a week</text>
+<rect x="475" y="399" width="375" height="50" rx="5" fill="#FBE1DD" stroke="#D2503F"/>
+<text x="484" y="420.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Neighbors</text>
+<text x="484" y="436.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Start yard signs and cards</text>
+<rect x="475" y="459" width="375" height="50" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="484" y="480.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Past customers</text>
+<text x="484" y="496.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Send the monthly email</text>
+<rect x="910" y="211" width="375" height="54" rx="5" fill="#111111" stroke="#111111"/>
+<text x="1097.5" y="233.8" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Month 3</text>
+<text x="1097.5" y="252.0" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="normal">Grow what works</text>
+<rect x="910" y="279" width="375" height="50" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="919" y="300.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Search</text>
+<text x="919" y="316.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Start local search ads</text>
+<rect x="910" y="339" width="375" height="50" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="919" y="360.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Local partners</text>
+<text x="919" y="376.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Meet the best partners monthly</text>
+<rect x="910" y="399" width="375" height="50" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="919" y="420.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">All</text>
+<text x="919" y="436.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Move budget to the door with the lowest cost per job</text>
+<rect x="40" y="535" width="520" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="49" y="555.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Budget</text>
+<rect x="560" y="535" width="475" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="569" y="555.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Amount</text>
+<rect x="1035" y="535" width="250" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="1044" y="555.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Starts</text>
+<rect x="40" y="567" width="520" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="588.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Local search ads</text>
+<rect x="560" y="567" width="475" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="569" y="588.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="1035" y="567" width="250" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1044" y="588.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Month 3</text>
+<rect x="40" y="601" width="520" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="622.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Yard signs and cards</text>
+<rect x="560" y="601" width="475" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="569" y="622.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">To confirm</text>
+<rect x="1035" y="601" width="250" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1044" y="622.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Month 2</text>
+<rect x="40" y="651" width="1245" height="35" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="673.0" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="bold">Agreed result: To confirm in writing before launch: what counts as a result, the number and the deadline</text>
+<polyline points="415,238.0 475,238.0" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+<polyline points="850,238.0 910,238.0" fill="none" stroke="#444B54" marker-end="url(#a)"/>
+</g>
+<g transform="translate(0 2555)">
+<rect x="40" y="20" width="1100" height="34" rx="0" fill="none" stroke="none"/>
+<text x="49" y="44.7" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="bold">Sample Home Services Company (fictional): Autopilot Plan</text>
+<rect x="40" y="56" width="1100" height="24" rx="0" fill="none" stroke="none"/>
+<text x="49" y="72.5" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">How many AI agents the business needs, the order to build them, and what people still do</text>
+<rect x="40" y="100" width="300" height="76" rx="5" fill="#FFFFFF" stroke="#111111"/>
+<text x="190.0" y="125.7" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">AI agents needed: 7</text>
+<text x="190.0" y="142.6" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="normal">2 Marketing, 4 Operations, 1 KPI and</text>
+<text x="190.0" y="159.5" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="normal">Reporting</text>
+<rect x="355" y="100" width="300" height="76" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="505.0" y="134.1" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Repeating tasks AI runs: 6 of 9</text>
+<text x="505.0" y="151.0" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="normal">A person handles exceptions</text>
+<rect x="670" y="100" width="300" height="76" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="820.0" y="134.1" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Tasks AI drafts: 2 of 9</text>
+<text x="820.0" y="151.0" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="normal">A person approves every time</text>
+<rect x="985" y="100" width="300" height="76" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="1135.0" y="134.1" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="bold">Tasks people keep: 1 of 9</text>
+<text x="1135.0" y="151.0" font-size="13" fill="#1A1A1A" text-anchor="middle" font-weight="normal">Not suitable for AI today</text>
+<rect x="40" y="200" width="130" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="49" y="220.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Order</text>
+<rect x="170" y="200" width="190" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="179" y="220.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">AI agent</text>
+<rect x="360" y="200" width="150" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="369" y="220.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Area</text>
+<rect x="510" y="200" width="385" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="519" y="220.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Repeating work it covers</text>
+<rect x="895" y="200" width="390" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="904" y="220.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Must be ready first</text>
+<rect x="40" y="232" width="130" height="50" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="261.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. Build first</text>
+<rect x="170" y="232" width="190" height="50" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="179" y="261.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Follow-up Agent</text>
+<rect x="360" y="232" width="150" height="50" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="369" y="261.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Marketing</text>
+<rect x="510" y="232" width="385" height="50" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="261.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Follow up on open estimates</text>
+<rect x="895" y="232" width="390" height="50" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="904" y="253.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Recorded consent, opt-out handling and agreed follow-up</text>
+<text x="904" y="269.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">times</text>
+<rect x="40" y="282" width="130" height="50" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="311.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. Build first</text>
+<rect x="170" y="282" width="190" height="50" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="179" y="311.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Front Desk Agent</text>
+<rect x="360" y="282" width="150" height="50" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="369" y="311.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="510" y="282" width="385" height="50" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="311.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">First reply to new leads; Qualify and book visits</text>
+<rect x="895" y="282" width="390" height="50" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="904" y="303.4" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Approved answers, booking rules, calendar access and a</text>
+<text x="904" y="319.0" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">person for transfers</text>
+<rect x="40" y="332" width="130" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="353.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Build next</text>
+<rect x="170" y="332" width="190" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="179" y="353.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Estimate Assistant</text>
+<rect x="360" y="332" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="369" y="353.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="510" y="332" width="385" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="353.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Write estimates</text>
+<rect x="895" y="332" width="390" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="904" y="353.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Current price list and a standard visit form</text>
+<rect x="40" y="366" width="130" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="387.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Build next</text>
+<rect x="170" y="366" width="190" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="179" y="387.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Job Coordinator</text>
+<rect x="360" y="366" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="369" y="387.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="510" y="366" width="385" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="387.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Chase job paperwork</text>
+<rect x="895" y="366" width="390" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="904" y="387.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">One job checklist with an owner for each item</text>
+<rect x="40" y="400" width="130" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="421.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. Build next</text>
+<rect x="170" y="400" width="190" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="179" y="421.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Aftercare Agent</text>
+<rect x="360" y="400" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="369" y="421.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="510" y="400" width="385" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="421.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Satisfaction checks and review requests</text>
+<rect x="895" y="400" width="390" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="904" y="421.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">A reliable &#x27;job complete&#x27; status and the review link</text>
+<rect x="40" y="434" width="130" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="455.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Build later</text>
+<rect x="170" y="434" width="190" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="179" y="455.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Campaign Assistant</text>
+<rect x="360" y="434" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="369" y="455.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Marketing</text>
+<rect x="510" y="434" width="385" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="455.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Create ads and posts</text>
+<rect x="895" y="434" width="390" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="904" y="455.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Approved offers, brand rules and past ad results</text>
+<rect x="40" y="468" width="130" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="489.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Build later</text>
+<rect x="170" y="468" width="190" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="179" y="489.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">KPI Reporter</text>
+<rect x="360" y="468" width="150" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="369" y="489.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">KPI and Reporting</text>
+<rect x="510" y="468" width="385" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="519" y="489.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Weekly KPI report</text>
+<rect x="895" y="468" width="390" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="904" y="489.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Stages kept up to date and KPI targets agreed</text>
+<rect x="40" y="532" width="1245" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="49" y="552.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">What people still do</text>
+<rect x="40" y="564" width="1245" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="49" y="585.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Attract: Approve the monthly offer and ad budget</text>
+<rect x="40" y="598" width="1245" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="49" y="619.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">New Lead: Take over any call the agent transfers</text>
+<rect x="40" y="632" width="1245" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="49" y="653.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Qualify and Book: Review unusual jobs before the visit</text>
+<rect x="40" y="666" width="1245" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="49" y="687.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Visit and Estimate: Inspect the home, take photos and measure</text>
+<rect x="40" y="700" width="1245" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="49" y="721.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Visit and Estimate: Check price and scope, then send</text>
+<rect x="40" y="734" width="1245" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="49" y="755.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Deposit and Schedule: Order equipment and confirm crew and permit</text>
+<rect x="40" y="768" width="1245" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="49" y="789.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Deliver the Job: Install, test and walk the customer through it</text>
+</g>
+<g transform="translate(0 3427)">
+<rect x="40" y="20" width="1100" height="34" rx="0" fill="none" stroke="none"/>
+<text x="49" y="44.7" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="bold">Sample Home Services Company (fictional): AI Agents</text>
+<rect x="40" y="56" width="1100" height="24" rx="0" fill="none" stroke="none"/>
+<text x="49" y="72.5" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">Which agent takes over which repeating work, and when it hands off to a person</text>
+<rect x="40" y="100" width="400" height="36" rx="5" fill="#111111" stroke="#111111"/>
+<text x="240.0" y="123.2" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Marketing</text>
+<rect x="40" y="150" width="400" height="165" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="49" y="174.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Campaign Assistant</text>
+<text x="49" y="189.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Replaces: Writing first drafts of ads, posts and pages</text>
+<text x="49" y="205.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Starts when: Monthly offer is approved</text>
+<text x="49" y="221.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Does: Drafts variations from the approved offer and past</text>
+<text x="49" y="236.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">results</text>
+<text x="49" y="252.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Hands off when: Every draft, for approval before it is</text>
+<text x="49" y="267.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">published</text>
+<text x="49" y="283.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Never: Publish or change budget alone</text>
+<text x="49" y="299.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Stages: Attract</text>
+<rect x="40" y="331" width="400" height="165" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="49" y="355.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Follow-up Agent</text>
+<text x="49" y="370.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Replaces: Chasing quiet leads and open estimates</text>
+<text x="49" y="386.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Starts when: No reply or decision within the agreed time</text>
+<text x="49" y="402.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Does: Sends personal follow-ups and records the reason for</text>
+<text x="49" y="417.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">delay</text>
+<text x="49" y="433.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Hands off when: Customer asks for a discount, a person or</text>
+<text x="49" y="448.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">a scope change</text>
+<text x="49" y="464.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Never: Offer discounts or message anyone who opted out</text>
+<text x="49" y="480.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Stages: Visit and Estimate</text>
+<rect x="470" y="100" width="400" height="36" rx="5" fill="#111111" stroke="#111111"/>
+<text x="670.0" y="123.2" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Operations</text>
+<rect x="470" y="150" width="400" height="165" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="479" y="174.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Front Desk Agent</text>
+<text x="479" y="189.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Replaces: First replies, qualifying questions and booking</text>
+<text x="479" y="205.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Starts when: New call, form or message</text>
+<text x="479" y="221.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Does: Answers from approved information, qualifies and</text>
+<text x="479" y="236.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">books</text>
+<text x="479" y="252.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Hands off when: Emergency, complaint, unclear answer or</text>
+<text x="479" y="267.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">request for a person</text>
+<text x="479" y="283.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Never: Quote prices or give repair or safety instructions</text>
+<text x="479" y="299.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Stages: New Lead, Qualify and Book</text>
+<rect x="470" y="331" width="400" height="149" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="479" y="355.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Estimate Assistant</text>
+<text x="479" y="370.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Replaces: Typing visit notes into an estimate</text>
+<text x="479" y="386.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Starts when: Site visit notes are submitted</text>
+<text x="479" y="401.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Does: Drafts scope and line items from the approved price</text>
+<text x="479" y="417.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">list</text>
+<text x="479" y="433.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Hands off when: Every estimate, for review before sending</text>
+<text x="479" y="448.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Never: Send an estimate or invent a price</text>
+<text x="479" y="464.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Stages: Visit and Estimate</text>
+<rect x="470" y="496" width="400" height="149" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="479" y="520.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Job Coordinator</text>
+<text x="479" y="535.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Replaces: Checking and chasing job paperwork</text>
+<text x="479" y="551.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Starts when: Estimate is accepted</text>
+<text x="479" y="566.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Does: Tracks the checklist, sends reminders and proposes</text>
+<text x="479" y="582.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">dates</text>
+<text x="479" y="598.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Hands off when: An item is late or the schedule conflicts</text>
+<text x="479" y="613.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Never: Order equipment or confirm a crew</text>
+<text x="479" y="629.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Stages: Deposit and Schedule</text>
+<rect x="470" y="661" width="400" height="165" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="479" y="685.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">Aftercare Agent</text>
+<text x="479" y="700.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Replaces: Satisfaction checks and review requests</text>
+<text x="479" y="716.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Starts when: Job is marked complete</text>
+<text x="479" y="732.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Does: Checks in with every customer and invites an honest</text>
+<text x="479" y="747.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">review</text>
+<text x="479" y="763.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Hands off when: Customer reports any problem</text>
+<text x="479" y="778.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Never: Offer rewards for reviews or ask only happy</text>
+<text x="479" y="794.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">customers</text>
+<text x="479" y="810.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Stages: Deliver the Job</text>
+<rect x="900" y="100" width="400" height="36" rx="5" fill="#111111" stroke="#111111"/>
+<text x="1100.0" y="123.2" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">KPI and Reporting</text>
+<rect x="900" y="150" width="400" height="165" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="909" y="174.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="bold">KPI Reporter</text>
+<text x="909" y="189.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Replaces: Building the weekly numbers by hand</text>
+<text x="909" y="205.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Starts when: Every Monday morning, or when a KPI misses</text>
+<text x="909" y="221.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">its target</text>
+<text x="909" y="236.7" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Does: Pulls the numbers, explains changes and lists the</text>
+<text x="909" y="252.3" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">top 3 fixes</text>
+<text x="909" y="267.9" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Hands off when: Data is missing or sources disagree</text>
+<text x="909" y="283.5" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Never: Fill gaps with estimated numbers</text>
+<text x="909" y="299.1" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Stages: Across all stages</text>
+</g>
+<g transform="translate(0 4323)">
+<rect x="40" y="20" width="1100" height="34" rx="0" fill="none" stroke="none"/>
+<text x="49" y="44.7" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="bold">Sample Home Services Company (fictional): Repeating Tasks</text>
+<rect x="40" y="56" width="1100" height="24" rx="0" fill="none" stroke="none"/>
+<text x="49" y="72.5" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">Work done again and again, and whether AI should take it over</text>
+<rect x="40" y="100" width="280" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="49" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Task</text>
+<rect x="320" y="100" width="140" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="329" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Area</text>
+<rect x="460" y="100" width="110" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="469" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Hours a week</text>
+<rect x="570" y="100" width="120" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="579" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Decision</text>
+<rect x="690" y="100" width="190" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="699" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">AI agent</text>
+<rect x="880" y="100" width="400" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="889" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Why</text>
+<rect x="40" y="132" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">First reply to new leads</text>
+<rect x="320" y="132" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="460" y="132" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">4.0</text>
+<rect x="570" y="132" width="120" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="579" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI replaces</text>
+<rect x="690" y="132" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Front Desk Agent</text>
+<rect x="880" y="132" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">High volume, same questions, speed matters</text>
+<rect x="40" y="166" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Qualify and book visits</text>
+<rect x="320" y="166" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="460" y="166" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">5.0</text>
+<rect x="570" y="166" width="120" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="579" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI replaces</text>
+<rect x="690" y="166" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Front Desk Agent</text>
+<rect x="880" y="166" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Fixed questions and calendar rules</text>
+<rect x="40" y="200" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Follow up on open estimates</text>
+<rect x="320" y="200" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Marketing</text>
+<rect x="460" y="200" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1.7</text>
+<rect x="570" y="200" width="120" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="579" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI replaces</text>
+<rect x="690" y="200" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Follow-up Agent</text>
+<rect x="880" y="200" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Often skipped when the team is busy</text>
+<rect x="40" y="234" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Weekly KPI report</text>
+<rect x="320" y="234" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">KPI and Reporting</text>
+<rect x="460" y="234" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1.5</text>
+<rect x="570" y="234" width="120" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="579" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI replaces</text>
+<rect x="690" y="234" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">KPI Reporter</text>
+<rect x="880" y="234" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Same data and layout every week</text>
+<rect x="40" y="268" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Chase job paperwork</text>
+<rect x="320" y="268" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="460" y="268" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Ask client</text>
+<rect x="570" y="268" width="120" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="579" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI replaces</text>
+<rect x="690" y="268" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Job Coordinator</text>
+<rect x="880" y="268" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Checklist work with clear rules</text>
+<rect x="40" y="302" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Satisfaction checks and review requests</text>
+<rect x="320" y="302" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="460" y="302" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Ask client</text>
+<rect x="570" y="302" width="120" height="34" rx="5" fill="#DCEDFD" stroke="#198CF5"/>
+<text x="579" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI replaces</text>
+<rect x="690" y="302" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Aftercare Agent</text>
+<rect x="880" y="302" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Same message after every job</text>
+<rect x="40" y="336" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Write estimates</text>
+<rect x="320" y="336" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="460" y="336" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">6.0</text>
+<rect x="570" y="336" width="120" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="579" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI assists</text>
+<rect x="690" y="336" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Estimate Assistant</text>
+<rect x="880" y="336" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI drafts, but a person must own price and scope</text>
+<rect x="40" y="370" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Create ads and posts</text>
+<rect x="320" y="370" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Marketing</text>
+<rect x="460" y="370" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3.8</text>
+<rect x="570" y="370" width="120" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="579" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI assists</text>
+<rect x="690" y="370" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Campaign Assistant</text>
+<rect x="880" y="370" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">AI drafts, a person approves claims and brand</text>
+<rect x="40" y="404" width="280" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Site inspection</text>
+<rect x="320" y="404" width="140" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="329" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Operations</text>
+<rect x="460" y="404" width="110" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">12.0</text>
+<rect x="570" y="404" width="120" height="34" rx="5" fill="#FFF2CC" stroke="#FDBD00"/>
+<text x="579" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Keep human</text>
+<rect x="690" y="404" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="699" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">None</text>
+<rect x="880" y="404" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="889" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Needs a trained person on site</text>
+<rect x="40" y="454" width="1240" height="34" rx="0" fill="#F4F5F7" stroke="#CBD0D6"/>
+<text x="49" y="475.6" font-size="13" fill="#1A1A1A" text-anchor="start" font-weight="bold">Current hours a week on tasks AI would replace: 12.2. 2 more replaceable task(s) have no time estimate yet.</text>
+</g>
+<g transform="translate(0 4881)">
+<rect x="40" y="20" width="1100" height="34" rx="0" fill="none" stroke="none"/>
+<text x="49" y="44.7" font-size="22" fill="#1A1A1A" text-anchor="start" font-weight="bold">Sample Home Services Company (fictional): KPIs and Questions</text>
+<rect x="40" y="56" width="1100" height="24" rx="0" fill="none" stroke="none"/>
+<text x="49" y="72.5" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">What to measure at each stage, and what the client still needs to confirm</text>
+<rect x="40" y="100" width="190" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="49" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Stage</text>
+<rect x="230" y="100" width="230" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="239" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">KPI</text>
+<rect x="460" y="100" width="400" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="469" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">How it is calculated</text>
+<rect x="860" y="100" width="220" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="869" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Where the data comes from</text>
+<rect x="1080" y="100" width="200" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="1089" y="120.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Target</text>
+<rect x="40" y="132" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Attract</text>
+<rect x="230" y="132" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Cost per lead</text>
+<rect x="460" y="132" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Ad spend / new leads</text>
+<rect x="860" y="132" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Ad accounts and CRM</text>
+<rect x="1080" y="132" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="153.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="166" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">New Lead</text>
+<rect x="230" y="166" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Speed to lead</text>
+<rect x="460" y="166" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Median time from lead created to first reply</text>
+<rect x="860" y="166" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">CRM</text>
+<rect x="1080" y="166" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="187.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="200" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">New Lead</text>
+<rect x="230" y="200" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Contact rate</text>
+<rect x="460" y="200" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Leads reached / new leads</text>
+<rect x="860" y="200" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">CRM</text>
+<rect x="1080" y="200" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="221.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="234" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Qualify and Book</text>
+<rect x="230" y="234" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Booking rate</text>
+<rect x="460" y="234" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Visits booked / leads reached</text>
+<rect x="860" y="234" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">CRM calendar</text>
+<rect x="1080" y="234" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="255.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="268" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Visit and Estimate</text>
+<rect x="230" y="268" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Estimate turnaround</text>
+<rect x="460" y="268" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Median time from visit to estimate sent</text>
+<rect x="860" y="268" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">CRM</text>
+<rect x="1080" y="268" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="289.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="302" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Visit and Estimate</text>
+<rect x="230" y="302" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Close rate</text>
+<rect x="460" y="302" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Estimates accepted / estimates sent</text>
+<rect x="860" y="302" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">CRM</text>
+<rect x="1080" y="302" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="323.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="336" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Deposit and Schedule</text>
+<rect x="230" y="336" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Days to install</text>
+<rect x="460" y="336" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Median days from acceptance to install</text>
+<rect x="860" y="336" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Job calendar</text>
+<rect x="1080" y="336" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="357.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="370" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Deliver the Job</text>
+<rect x="230" y="370" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">On-time completion</text>
+<rect x="460" y="370" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Jobs finished on the planned date / all jobs</text>
+<rect x="860" y="370" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Job calendar</text>
+<rect x="1080" y="370" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="391.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="404" width="190" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="49" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Deliver the Job</text>
+<rect x="230" y="404" width="230" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="239" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Callback rate</text>
+<rect x="460" y="404" width="400" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="469" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Jobs needing a return visit / completed jobs</text>
+<rect x="860" y="404" width="220" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="869" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Job records</text>
+<rect x="1080" y="404" width="200" height="34" rx="0" fill="#FFFFFF" stroke="#CBD0D6"/>
+<text x="1089" y="425.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">Set with client</text>
+<rect x="40" y="468" width="1240" height="32" rx="5" fill="#111111" stroke="#111111"/>
+<text x="49" y="488.2" font-size="12" fill="#FFFFFF" text-anchor="start" font-weight="bold">Open questions for the client</text>
+<rect x="40" y="500" width="1240" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="521.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">1. What target should each KPI have, and what is the number today?</text>
+<rect x="40" y="534" width="1240" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="555.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">2. How long does chasing paperwork and asking for reviews take each week?</text>
+<rect x="40" y="568" width="1240" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="589.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">3. Who takes transferred calls after hours?</text>
+<rect x="40" y="602" width="1240" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="623.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">4. How is consent for texts and AI calls collected and recorded?</text>
+<rect x="40" y="636" width="1240" height="34" rx="5" fill="#E1F6E2" stroke="#35CA38"/>
+<text x="49" y="657.2" font-size="12" fill="#1A1A1A" text-anchor="start" font-weight="normal">5. What is the monthly budget for ads?</text>
+</g></svg>

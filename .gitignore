@@ -1,0 +1,8 @@
+# Client work stays off GitHub by default
+clients/*
+!clients/.gitkeep
+
+__pycache__/
+.DS_Store
+.env
+.claude/settings.local.json

@@ -1,0 +1,171 @@
+{
+  "client": "Sample Online Store (fictional)",
+  "service": "Coffee beans and brewing gear, shipped to homes",
+  "blueprint": {
+    "prepared_on": "Example only: the store, its tools and its numbers are made up.",
+    "bottleneck": "The team answers the same order questions all day, so nobody brings past buyers back",
+    "first_agent": "order-help",
+    "best_path": "Crewworx",
+    "path_reason": "The store already works. The repeating work needs to be done and supervised",
+    "pain_points": [
+      {"said": "We answer 'where is my order?' all day", "causes": "Lost time and slow replies", "where": "Pack and Ship"},
+      {"said": "Most people buy once and never return", "causes": "Every sale needs a new customer", "where": "Receive and Reorder"},
+      {"said": "People ask which coffee to pick, then leave", "causes": "Lost sales", "where": "Choose"},
+      {"said": "Popular items sell out before we notice", "causes": "Refunds and lost sales", "where": "Pack and Ship"}
+    ],
+    "fixes": [
+      {"fix": "Send tracking updates before customers ask", "solves": "Constant order questions", "who": "High Level Worx", "when": "To confirm"},
+      {"fix": "Launch the Order Help Agent", "solves": "Slow replies", "who": "High Level Worx, approved by you", "when": "To confirm"},
+      {"fix": "Remind past buyers when it is time to reorder", "solves": "One-time buyers", "who": "High Level Worx, approved by you", "when": "To confirm"},
+      {"fix": "Add a short coffee finder to the site", "solves": "Shoppers who can't choose", "who": "Your web designer", "when": "To confirm"},
+      {"fix": "Start the 90-day marketing plan", "solves": "Relying on one source of sales", "who": "High Level Worx and your team", "when": "To confirm"}
+    ],
+    "tools": [
+      {"name": "Store platform", "used_for": "Products, orders and payment", "monthly_cost": 105, "decision": "keep", "why": "It works well and holds all orders"},
+      {"name": "Email tool", "used_for": "Newsletters", "monthly_cost": 60, "decision": "connect", "why": "It can't see what each customer bought"},
+      {"name": "Separate review app", "used_for": "Product reviews", "monthly_cost": 35, "decision": "cancel", "why": "The email tool can ask for reviews"}
+    ],
+    "needs_from_client": ["Access to the store, email tool, shipping account and ad accounts", "Your return, refund and shipping rules", "One person who can approve AI agents before they go live"],
+    "next_step": "Answer the open questions, then confirm dates, scope and the agreed marketing result in writing"
+  },
+  "stages": [
+    {
+      "id": "attract", "name": "Attract", "goal": "Bring in people who love good coffee", "owner": "Marketing",
+      "triggers": ["Marketing plan is approved"],
+      "actions": [
+        {"text": "Choose the monthly theme and offer", "by": "human"},
+        {"text": "Draft posts, emails and product text for approval", "by": "ai", "agent": "content"},
+        {"text": "Tag every link so each sale shows its source", "by": "system"}
+      ],
+      "moves_on_when": "A shopper visits a product page",
+      "if_stuck": "Visits fall for two weeks: check each door and fix the weakest one",
+      "kpis": [{"name": "Sales by door", "formula": "Orders counted by source", "source": "Store reports", "target": "Set with client"}]
+    },
+    {
+      "id": "choose", "name": "Choose", "goal": "Help shoppers pick the right coffee", "owner": "Store manager",
+      "triggers": ["Shopper opens a product page", "Shopper sends a question"],
+      "actions": [
+        {"text": "Answer product questions and suggest a match", "by": "ai", "agent": "order-help"},
+        {"text": "Take over allergy or wholesale questions", "by": "human"}
+      ],
+      "moves_on_when": "Shopper adds an item to the cart",
+      "if_stuck": "Question not answered: create a task for the store manager",
+      "kpis": [{"name": "Add-to-cart rate", "formula": "Visits with an item added / all visits", "source": "Store reports", "target": "Set with client"}]
+    },
+    {
+      "id": "order", "name": "Order", "goal": "Make paying quick and clear", "owner": "Store manager",
+      "triggers": ["Checkout starts"],
+      "actions": [
+        {"text": "Show the full price, delivery cost and date", "by": "system"},
+        {"text": "Take payment and send the receipt", "by": "system"},
+        {"text": "Remind shoppers who agreed to emails about a saved cart", "by": "system"}
+      ],
+      "moves_on_when": "Payment is received",
+      "if_stuck": "Cart left behind: send one reminder, then stop",
+      "kpis": [{"name": "Checkout completion", "formula": "Orders paid / checkouts started", "source": "Store reports", "target": "Set with client"}]
+    },
+    {
+      "id": "ship", "name": "Pack and Ship", "goal": "Send fresh coffee on time", "owner": "Warehouse lead",
+      "triggers": ["Payment received"],
+      "actions": [
+        {"text": "Roast, pack and check the order", "by": "human"},
+        {"text": "Send tracking and delay updates", "by": "system"},
+        {"text": "Flag items that may sell out and draft a reorder", "by": "ai", "agent": "stock"},
+        {"text": "Approve stock orders", "by": "human"}
+      ],
+      "moves_on_when": "Carrier marks the order delivered",
+      "if_stuck": "No movement by the promised date: warehouse lead contacts the carrier and customer",
+      "kpis": [{"name": "On-time shipping", "formula": "Orders shipped by the promised date / all orders", "source": "Shipping account", "target": "Set with client"}]
+    },
+    {
+      "id": "receive", "name": "Receive and Reorder", "goal": "Make sure they love it and come back", "owner": "Store manager",
+      "triggers": ["Order is delivered"],
+      "actions": [
+        {"text": "Help with brewing, missing items and returns", "by": "ai", "agent": "order-help"},
+        {"text": "Approve refunds and replacements", "by": "human"},
+        {"text": "Ask every buyer for an honest review", "by": "system"},
+        {"text": "Write a reorder reminder based on past orders", "by": "ai", "agent": "reorder"}
+      ],
+      "moves_on_when": "Customer keeps the order and any problem is solved",
+      "if_stuck": "Problem open for more than one day: store manager calls or writes",
+      "kpis": [{"name": "Repeat order rate", "formula": "Customers with a second order / all customers", "source": "Store reports", "target": "Set with client"}]
+    }
+  ],
+  "ai_agents": [
+    {"id": "order-help", "name": "Order Help Agent", "area": "operations", "replaces": "Answering order, product and return questions", "trigger": "New email, chat or social message", "does": "Checks the order, answers from store rules and suggests products", "hands_off_when": "Refund, allergy question, angry customer or request for a person", "never_does": "Approve refunds or give health advice", "needs": "Order access, written store rules and a person for handoffs", "build_phase": 1},
+    {"id": "reorder", "name": "Reorder Assistant", "area": "marketing", "replaces": "Working out who to remind and writing to them", "trigger": "Customer is likely to be running low", "does": "Sends a short reminder based on past orders", "hands_off_when": "Customer replies with a problem", "never_does": "Message anyone who opted out, or invent a discount", "needs": "Email consent, order history and approved wording", "build_phase": 1},
+    {"id": "stock", "name": "Stock Assistant", "area": "operations", "replaces": "Checking stock levels by hand", "trigger": "Every morning", "does": "Compares stock with recent sales and drafts a reorder", "hands_off_when": "Every reorder, for approval", "never_does": "Place an order with a supplier", "needs": "Correct stock counts and supplier lead times", "build_phase": 2},
+    {"id": "content", "name": "Content Assistant", "area": "marketing", "replaces": "First drafts of posts, emails and product text", "trigger": "Monthly theme is approved", "does": "Drafts from the theme and real customer questions", "hands_off_when": "Every draft, for approval", "never_does": "Publish alone or write fake reviews", "needs": "Brand voice, product facts and photos", "build_phase": 2},
+    {"id": "numbers", "name": "Numbers Reporter", "area": "kpi", "replaces": "Building the weekly report", "trigger": "Every Monday morning", "does": "Reports sales by door, repeat orders and 3 suggested changes", "hands_off_when": "Data is missing or does not match", "never_does": "Fill gaps with estimated numbers", "needs": "Tagged links and agreed targets", "build_phase": 3}
+  ],
+  "repeating_tasks": [
+    {"task": "Answer order and product questions", "area": "operations", "times_per_week": 120, "minutes_each": 5, "verdict": "replace", "agent": "order-help", "why": "Same questions, and the answers are in the order record"},
+    {"task": "Remind past buyers", "area": "marketing", "times_per_week": null, "minutes_each": null, "verdict": "replace", "agent": "reorder", "why": "Not done today because it takes too long"},
+    {"task": "Build the weekly report", "area": "kpi", "times_per_week": 1, "minutes_each": 120, "verdict": "replace", "agent": "numbers", "why": "Same data every week"},
+    {"task": "Check stock and plan reorders", "area": "operations", "times_per_week": 5, "minutes_each": 30, "verdict": "assist", "agent": "stock", "why": "A wrong order costs money, so a person approves"},
+    {"task": "Write posts, emails and product text", "area": "marketing", "times_per_week": 6, "minutes_each": 40, "verdict": "assist", "agent": "content", "why": "A person protects the brand and facts"},
+    {"task": "Roast and pack orders", "area": "operations", "times_per_week": null, "minutes_each": null, "verdict": "human", "agent": null, "why": "Hands-on work"}
+  ],
+  "marketing_plan": {
+    "big_idea": "Coffee runs out, so the best next sale is often to someone who already bought. Keep past buyers first, then open three more doors",
+    "doors": [
+      {"name": "Past buyers", "goal": "Be the coffee they reorder", "why": "They already know the taste, and coffee runs out",
+       "actions": [
+         {"when": "Week 1", "do": "Set up the reorder reminder for buyers who agreed to email", "who": "High Level Worx"},
+         {"when": "Week 3", "do": "Offer a simple subscription", "who": "Store manager"},
+         {"when": "Monthly", "do": "Send one useful email with a brewing tip", "who": "Marketing"}],
+       "track": "Repeat orders", "rules": "Email only people who agreed. Include an unsubscribe link and clear renewal terms"},
+      {"name": "Search", "goal": "Be the answer when people look for better coffee", "why": "People who search already want to buy or learn",
+       "actions": [
+         {"when": "Month 1", "do": "Rewrite the 10 best-selling product pages", "who": "High Level Worx"},
+         {"when": "Month 2", "do": "Add pages that answer common brewing questions", "who": "High Level Worx"},
+         {"when": "Month 3", "do": "Start shopping ads for best sellers", "who": "High Level Worx"}],
+       "track": "Orders from search", "rules": "Prices and stock in ads must match the store"},
+      {"name": "Creators", "goal": "Be the coffee home brewers show their friends", "why": "Shoppers want to see how it brews before they buy",
+       "actions": [
+         {"when": "Month 1", "do": "List 30 small coffee creators who fit the brand", "who": "Marketing"},
+         {"when": "Month 2", "do": "Send samples and agree on clear terms", "who": "Marketing"},
+         {"when": "Weekly", "do": "Post 2 short brewing videos", "who": "Store manager"}],
+       "track": "Orders with a creator code", "rules": "Creators must say clearly when they were paid or given products"},
+      {"name": "Offices and cafes", "goal": "Be the easy choice for a bulk order", "why": "One account can order every month",
+       "actions": [
+         {"when": "Month 2", "do": "Make one wholesale page with a sample request", "who": "Your web designer"},
+         {"when": "Month 3", "do": "Contact 10 local offices or cafes a week", "who": "Owner"}],
+       "track": "Sample requests and wholesale orders", "rules": "Use business contacts only, with a way to opt out"}
+    ],
+    "partner_tiers": [],
+    "months": [
+      {"goal": "Keep the buyers you have", "tasks": [
+        {"door": "Past buyers", "task": "Turn on reorder reminders"},
+        {"door": "Past buyers", "task": "Launch a simple subscription"},
+        {"door": "Search", "task": "Rewrite the 10 best product pages"},
+        {"door": "Creators", "task": "List 30 creators who fit"}]},
+      {"goal": "Build trust", "tasks": [
+        {"door": "Creators", "task": "Send samples to the first creators"},
+        {"door": "Search", "task": "Add brewing answer pages"},
+        {"door": "Offices and cafes", "task": "Open the wholesale page"},
+        {"door": "Past buyers", "task": "Send the monthly brewing email"}]},
+      {"goal": "Grow what works", "tasks": [
+        {"door": "Search", "task": "Start shopping ads for best sellers"},
+        {"door": "Offices and cafes", "task": "Contact 10 businesses a week"},
+        {"door": "Creators", "task": "Work again with creators who sold"},
+        {"door": "All", "task": "Move budget to the door with the lowest cost per order"}]}
+    ],
+    "ad_messages": [
+      {"audience": "Home brewers", "channel": "Shopping ads and short video", "message": "Not sure which coffee to pick? Tell us how you brew and we'll suggest one."},
+      {"audience": "Past buyers", "channel": "Email", "message": "Running low? Reorder your last bag in one click."}
+    ],
+    "budget": [
+      {"item": "Coffee samples for creators", "amount": "To confirm", "starts": "Month 2"},
+      {"item": "Shopping ads", "amount": "To confirm", "starts": "Month 3"}
+    ],
+    "agreed_result": "To confirm in writing before launch: what counts as a result, the number and the deadline",
+    "sources": []
+  },
+  "open_questions": [
+    "What share of customers order a second time today?",
+    "What does each order earn after shipping and product cost?",
+    "How many past buyers have agreed to receive email?",
+    "What is the monthly budget for ads and samples?"
+  ]
+}

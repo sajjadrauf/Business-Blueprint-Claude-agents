@@ -1,0 +1,225 @@
+{
+  "client": "Sample PI Practice (fictional)",
+  "service": "Chiropractic care for car accident patients",
+  "blueprint": {
+    "prepared_on": "Example only: the practice, its tools and its numbers are made up.",
+    "bottleneck": "New accident patients and lawyers wait too long for an answer, so they go elsewhere",
+    "first_agent": "front-desk",
+    "best_path": "Frameworx",
+    "path_reason": "Calls, referrals and follow-up need one working system first. Add Leadworx once new patients get a fast reply",
+    "pain_points": [
+      {"said": "Referrals come by text, email and phone, and some get missed", "causes": "Lost patients", "where": "New Inquiry"},
+      {"said": "We rely on two law firms for most new patients", "causes": "Risk if one stops sending", "where": "Attract"},
+      {"said": "Lawyers keep calling us for updates", "causes": "Staff time and weaker trust", "where": "Care and Updates"},
+      {"said": "I can't see where patients come from", "causes": "Guessing where to spend", "where": "Every stage"}
+    ],
+    "fixes": [
+      {"fix": "Bring every referral, call and form into one CRM", "solves": "Missed referrals", "who": "High Level Worx", "when": "To confirm"},
+      {"fix": "Launch the Front Desk Agent for replies and booking", "solves": "Slow first answers", "who": "High Level Worx, approved by you", "when": "To confirm"},
+      {"fix": "Send lawyers updates on a fixed schedule", "solves": "Lawyers calling for updates", "who": "Your case manager", "when": "To confirm"},
+      {"fix": "Start the 90-day marketing plan", "solves": "Too few referral sources", "who": "High Level Worx and your team", "when": "To confirm"},
+      {"fix": "Review patient sources every month", "solves": "Guessing where to spend", "who": "Practice owner", "when": "To confirm"}
+    ],
+    "tools": [
+      {"name": "Practice management system", "used_for": "Patient records and billing", "monthly_cost": null, "decision": "keep", "why": "Medical records stay here"},
+      {"name": "Website and referral forms", "used_for": "New inquiries", "monthly_cost": null, "decision": "connect", "why": "Forms arrive by email today and get missed"},
+      {"name": "Separate texting app", "used_for": "Appointment reminders", "monthly_cost": 79, "decision": "cancel", "why": "The CRM can send these"}
+    ],
+    "needs_from_client": [
+      "Access to the CRM, phone system, website, ad accounts and Google profiles",
+      "Signed privacy agreements (BAAs) for every tool that will hold patient information",
+      "Approval of ads by someone who knows your state's rules for patient advertising",
+      "One person who can approve AI agents before they go live"
+    ],
+    "next_step": "Answer the open questions, then confirm dates, scope and the agreed marketing result in writing"
+  },
+  "stages": [
+    {
+      "id": "attract", "name": "Attract", "goal": "Be known before the crash and easy to find after it", "owner": "Marketing",
+      "triggers": ["Marketing plan is approved"],
+      "actions": [
+        {"text": "Meet lawyers and specialists, and film short videos", "by": "human"},
+        {"text": "Draft partner messages for approval", "by": "ai", "agent": "partner"},
+        {"text": "Draft posts, pages and video scripts for approval", "by": "ai", "agent": "content"},
+        {"text": "Record the source of every call and form", "by": "system"}
+      ],
+      "moves_on_when": "A patient, lawyer or specialist makes contact",
+      "if_stuck": "No new inquiries for a week: review each door and fix the weakest one",
+      "kpis": [{"name": "Inquiries by door", "formula": "New inquiries counted by source", "source": "CRM", "target": "Set with client"}]
+    },
+    {
+      "id": "inquiry", "name": "New Inquiry", "goal": "Answer fast, day or night", "owner": "Intake team",
+      "triggers": ["Call, form or message arrives", "Lawyer or specialist sends a referral"],
+      "actions": [
+        {"text": "Create one record and check for duplicates", "by": "system"},
+        {"text": "Reply and collect contact details and preferred office", "by": "ai", "agent": "front-desk"},
+        {"text": "Take over urgent, medical or legal questions", "by": "human"}
+      ],
+      "moves_on_when": "The patient has been reached",
+      "if_stuck": "Not reached: follow up at the agreed times, then tell the referring office",
+      "kpis": [{"name": "Speed to first reply", "formula": "Median time from inquiry to first reply", "source": "CRM and phone system", "target": "Set with client"}]
+    },
+    {
+      "id": "book", "name": "Intake and Booking", "goal": "Get the patient to a first visit", "owner": "Intake team",
+      "triggers": ["Patient replies or answers"],
+      "actions": [
+        {"text": "Offer times at the nearest office and book", "by": "ai", "agent": "front-desk"},
+        {"text": "Send intake forms, confirmation and reminders", "by": "system"},
+        {"text": "Check coverage and any letter of protection", "by": "human"},
+        {"text": "Follow up when a visit is missed or not booked", "by": "ai", "agent": "follow-up"}
+      ],
+      "moves_on_when": "Patient arrives for the first visit",
+      "if_stuck": "Missed visit: offer two new times, then create a call task",
+      "kpis": [{"name": "Show rate", "formula": "First visits attended / first visits booked", "source": "Calendar", "target": "Set with client"}]
+    },
+    {
+      "id": "first-visit", "name": "First Visit", "goal": "Examine the patient and agree on care", "owner": "Doctor",
+      "triggers": ["Patient checks in"],
+      "actions": [
+        {"text": "Examine the patient and explain the care plan", "by": "human"},
+        {"text": "Refer to a specialist when medically needed", "by": "human"},
+        {"text": "Book the next visits", "by": "human"}
+      ],
+      "moves_on_when": "Care plan is agreed and next visits are booked",
+      "if_stuck": "No next visit booked: front desk calls the same day",
+      "kpis": [{"name": "Care plan start rate", "formula": "Patients who start care / patients examined", "source": "Practice system", "target": "Set with client"}]
+    },
+    {
+      "id": "care", "name": "Care and Updates", "goal": "Keep care on track and partners informed", "owner": "Case manager",
+      "triggers": ["First treatment visit is complete"],
+      "actions": [
+        {"text": "Treat the patient and record progress", "by": "human"},
+        {"text": "Draft visit-status updates for lawyers", "by": "ai", "agent": "updates"},
+        {"text": "Check patient permission, approve and send", "by": "human"},
+        {"text": "Alert the case manager to missed visits", "by": "system"}
+      ],
+      "moves_on_when": "Doctor confirms care is complete",
+      "if_stuck": "Two missed visits: case manager calls the patient",
+      "kpis": [{"name": "Updates on time", "formula": "Updates sent on schedule / updates due", "source": "CRM tasks", "target": "Set with client"}]
+    },
+    {
+      "id": "complete", "name": "Care Complete", "goal": "Close the case well and stay in touch", "owner": "Case manager",
+      "triggers": ["Doctor marks care complete"],
+      "actions": [
+        {"text": "Complete the final exam and report", "by": "human"},
+        {"text": "Send approved records and bills to the right office", "by": "human"},
+        {"text": "Ask every patient for feedback and an honest review", "by": "ai", "agent": "aftercare"},
+        {"text": "Add patients who agreed to the monthly email", "by": "system"}
+      ],
+      "moves_on_when": "Final records are sent and accepted",
+      "if_stuck": "Records not accepted within the agreed time: case manager calls the law office",
+      "kpis": [{"name": "Records turnaround", "formula": "Median days from care complete to records sent", "source": "CRM tasks", "target": "Set with client"}]
+    }
+  ],
+  "ai_agents": [
+    {"id": "front-desk", "name": "Front Desk Agent", "area": "operations", "replaces": "First replies, contact details and booking", "trigger": "New call, form, message or referral", "does": "Answers approved questions and books the nearest office", "hands_off_when": "Emergency, medical or legal question, complaint, or request for a person", "never_does": "Give medical or legal advice, or promise coverage", "needs": "BAA in place, approved answers, booking rules and a person for transfers", "build_phase": 1},
+    {"id": "follow-up", "name": "Follow-up Agent", "area": "marketing", "replaces": "Chasing missed visits and unbooked inquiries", "trigger": "Visit missed or no booking within the agreed time", "does": "Offers new times and records the reason", "hands_off_when": "Patient reports worse symptoms or asks for a person", "never_does": "Message anyone who opted out", "needs": "Recorded consent, opt-out handling and agreed follow-up times", "build_phase": 1},
+    {"id": "updates", "name": "Case Update Assistant", "area": "operations", "replaces": "Writing visit-status updates for lawyers", "trigger": "Update is due on the schedule", "does": "Drafts a short update from approved visit data", "hands_off_when": "Every draft, for permission check and approval", "never_does": "Send records or give a medical opinion", "needs": "BAA in place, patient permission on file and an update template", "build_phase": 2},
+    {"id": "aftercare", "name": "Aftercare Agent", "area": "operations", "replaces": "Feedback and review requests", "trigger": "Care is marked complete", "does": "Asks every patient for feedback and an honest review", "hands_off_when": "Patient reports a problem", "never_does": "Offer rewards or ask only happy patients", "needs": "Recorded consent and a review link for each office", "build_phase": 2},
+    {"id": "partner", "name": "Partner Outreach Assistant", "area": "marketing", "replaces": "Researching firms and drafting partner messages", "trigger": "Every weekday, from the approved partner list", "does": "Drafts messages to law offices and specialists", "hands_off_when": "Every message, for approval before it is sent", "never_does": "Offer anything of value for referrals or use patient data", "needs": "Approved partner list, message rules and tier for each firm", "build_phase": 2},
+    {"id": "content", "name": "Content Assistant", "area": "marketing", "replaces": "First drafts of posts, pages and video scripts", "trigger": "Start of each week", "does": "Drafts from real patient questions, without patient details", "hands_off_when": "Every draft, for doctor and rules review", "never_does": "Publish alone or promise results", "needs": "Topic list, brand voice and state advertising rules", "build_phase": 3},
+    {"id": "kpi-reporter", "name": "KPI Reporter", "area": "kpi", "replaces": "Building the monthly numbers by hand", "trigger": "First business day of the month", "does": "Reports patients by door, cost and stage, with 3 suggested changes", "hands_off_when": "Data is missing or sources disagree", "never_does": "Fill gaps with estimated numbers", "needs": "Source tracking on every inquiry and agreed targets", "build_phase": 3}
+  ],
+  "repeating_tasks": [
+    {"task": "Answer new inquiries and book visits", "area": "operations", "times_per_week": 50, "minutes_each": 9, "verdict": "replace", "agent": "front-desk", "why": "Same questions every day, and speed matters"},
+    {"task": "Follow up on missed and unbooked visits", "area": "marketing", "times_per_week": 24, "minutes_each": 5, "verdict": "replace", "agent": "follow-up", "why": "Often skipped when the office is busy"},
+    {"task": "Ask for feedback and reviews", "area": "operations", "times_per_week": null, "minutes_each": null, "verdict": "replace", "agent": "aftercare", "why": "Same request after every case"},
+    {"task": "Build the monthly report", "area": "kpi", "times_per_week": 0.25, "minutes_each": 240, "verdict": "replace", "agent": "kpi-reporter", "why": "Same data and layout every month"},
+    {"task": "Write updates for lawyers", "area": "operations", "times_per_week": 30, "minutes_each": 8, "verdict": "assist", "agent": "updates", "why": "Health information needs a permission check by a person"},
+    {"task": "Message lawyers and specialists", "area": "marketing", "times_per_week": 25, "minutes_each": 6, "verdict": "assist", "agent": "partner", "why": "Referral rules and tone need a person"},
+    {"task": "Write posts and video scripts", "area": "marketing", "times_per_week": 3, "minutes_each": 40, "verdict": "assist", "agent": "content", "why": "Health claims need a doctor's review"},
+    {"task": "Examine and treat patients", "area": "operations", "times_per_week": null, "minutes_each": null, "verdict": "human", "agent": null, "why": "Clinical care"}
+  ],
+  "marketing_plan": {
+    "big_idea": "Accident patients arrive through four doors: a lawyer, a specialist, their own search, or a patient you already have. Use all four",
+    "doors": [
+      {
+        "name": "Lawyers", "goal": "Be the doctor lawyers trust", "why": "About 8 in 10 auto claimants who used an attorney said the attorney referred them to a medical provider [1]",
+        "actions": [
+          {"when": "Week 1", "do": "List injury law firms near each office", "who": "High Level Worx"},
+          {"when": "Daily", "do": "Message lawyers and their staff, and ask for a 15-minute call", "who": "Practice liaison"},
+          {"when": "Week 2", "do": "Run Facebook ads to lawyers", "who": "High Level Worx"},
+          {"when": "Week 2", "do": "Share a sample report and how fast you send it", "who": "Case manager"}
+        ],
+        "track": "Lawyer calls booked and new patients from lawyers",
+        "rules": "Use business contacts only, never patient lists. Do not promise case results"
+      },
+      {
+        "name": "Specialists", "goal": "Be the doctor specialists send patients to", "why": "Some patients need orthopedic, nerve, pain or imaging care, so two-way relationships help them get it",
+        "actions": [
+          {"when": "Month 1", "do": "List orthopedic, neurology, pain, imaging and urgent care offices nearby", "who": "High Level Worx"},
+          {"when": "Month 2", "do": "Give short talks and a one-page sheet on accident care", "who": "Doctor"},
+          {"when": "Ongoing", "do": "Refer patients out when medically needed", "who": "Doctor"}
+        ],
+        "track": "Patients sent by specialists",
+        "rules": "Never pay or give gifts for referrals. Refer only when medically needed"
+      },
+      {
+        "name": "Their own search", "goal": "Be the first doctor they find", "why": "People compare reviews and local results when they do not already know a doctor",
+        "actions": [
+          {"when": "Week 1", "do": "Complete the Google profile for each office and post weekly", "who": "High Level Worx"},
+          {"when": "Month 1-2", "do": "Add city pages and pages on whiplash, back pain and what to do after a crash", "who": "High Level Worx"},
+          {"when": "Weekly", "do": "Post 2 or 3 short videos with the doctor", "who": "Doctor and High Level Worx"},
+          {"when": "Month 3", "do": "Start Google Ads and local social ads", "who": "High Level Worx"}
+        ],
+        "track": "Google calls, new reviews and website inquiries",
+        "rules": "Check state rules first. Never use crash reports. Say when a video is made with AI"
+      },
+      {
+        "name": "Past patients", "goal": "Stay in touch with people who know you", "why": "They already know you, and reaching them costs little",
+        "actions": [
+          {"when": "Week 2", "do": "Send a friendly note to past patients who agreed to hear from you", "who": "Front office"},
+          {"when": "Monthly", "do": "Send health tips and office news by email", "who": "High Level Worx"},
+          {"when": "Month 3", "do": "Hold a local talk or event", "who": "Doctor"}
+        ],
+        "track": "Returning patients and patients sent by patients",
+        "rules": "Email only people who agreed, with an unsubscribe link. Get written permission for patient stories"
+      }
+    ],
+    "partner_tiers": [
+      {"tier": "A", "who": "Send the most patients", "contact": "Meet every month"},
+      {"tier": "B", "who": "Send some patients", "contact": "Update every 3 months"},
+      {"tier": "C", "who": "New firms", "contact": "LinkedIn and Facebook ads"}
+    ],
+    "months": [
+      {"goal": "Get found and get known", "tasks": [
+        {"door": "Their own search", "task": "Set up the Google profile for each office"},
+        {"door": "Lawyers", "task": "List law firms and start LinkedIn messages"},
+        {"door": "Lawyers", "task": "Start Facebook ads to lawyers"},
+        {"door": "Past patients", "task": "Contact past patients who agreed"},
+        {"door": "Specialists", "task": "List specialists near each office"}
+      ]},
+      {"goal": "Build trust", "tasks": [
+        {"door": "Their own search", "task": "Post 2 or 3 short videos every week"},
+        {"door": "Their own search", "task": "Add city and injury pages to the website"},
+        {"door": "Specialists", "task": "Meet local specialists"},
+        {"door": "Past patients", "task": "Send the first monthly email"}
+      ]},
+      {"goal": "Grow what works", "tasks": [
+        {"door": "All", "task": "Finish the state rules check before any patient ads"},
+        {"door": "Their own search", "task": "Start Google Ads and local social ads"},
+        {"door": "Past patients", "task": "Hold a local event or talk"},
+        {"door": "All", "task": "Check the numbers and move budget to what works"}
+      ]}
+    ],
+    "ad_messages": [
+      {"audience": "Accident patients", "channel": "Google and local social ads", "message": "Hurt in a car accident? You may be able to get checked with no out-of-pocket cost. Coverage varies."},
+      {"audience": "Injury lawyers", "channel": "Facebook and LinkedIn", "message": "Your clients seen quickly, and updates sent on a schedule you can count on."}
+    ],
+    "budget": [
+      {"item": "Facebook ads to lawyers", "amount": "$300 to $450 a month for each office", "starts": "Week 2"},
+      {"item": "Google and local social ads for patients", "amount": "To confirm", "starts": "Month 3"}
+    ],
+    "agreed_result": "To confirm in writing before launch: what counts as a result, the number and the deadline",
+    "sources": [
+      {"id": 1, "text": "Insurance Research Council, Public Opinions on Attorney Involvement in Auto Insurance Claims: 2026, reported by Insurance Business", "url": "https://www.insurancebusinessmag.com/us/news/auto-motor/attorneys-enter-auto-claims-within-days-not-weeks-irc-survey-592111.aspx"}
+    ]
+  },
+  "open_questions": [
+    "How many new accident patients come from each door today?",
+    "What result, number and deadline should the marketing plan be judged on?",
+    "What is the monthly budget for patient ads?",
+    "How is consent for texts, emails and AI calls collected and recorded?",
+    "Who will check state rules for patient ads and contact with lawyers?"
+  ]
+}
